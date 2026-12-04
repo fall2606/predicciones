@@ -1,6 +1,10 @@
 event_ticker,series_ticker,title,start_time,motivo
 KXCOACHOUTMLBDATE-27NYY,KXCOACHOUTMLBDATE,Aaron Boone: Out by Date,,mercado_no_partido/futuro_premio_o_prop
 KXMLB-27,KXMLB,2027 Pro Baseball Champion,,mercado_no_partido/futuro_premio_o_prop
+KXMLBCAREERHITS-JALTUVE27,KXMLBCAREERHITS,Jose Altuve Career Regular Season Hits,,evento_no_identificado/otro
+KXMLBCAREERHRS-AJUDGE99,KXMLBCAREERHRS,Aaron Judge Career Regular Season Home Runs,,evento_no_identificado/otro
+KXMLBCAREERHRS-SOHTANI17,KXMLBCAREERHRS,Shohei Ohtani Career Regular Season Home Runs,,evento_no_identificado/otro
+KXMLBCAREERK-SOHTANI17,KXMLBCAREERK,Shohei Ohtani Career Regular Season Pitching Strikeouts,,evento_no_identificado/otro
 KXMLBCBA-28,KXMLBCBA,Pro Baseball new CBA agreement,,evento_no_identificado/otro
 KXMLBCBACAP-27DEC01CAPLEVEL,KXMLBCBACAP,What initial hard salary cap will the next Pro Baseball CBA set?,,evento_no_identificado/otro
 KXMLBCBATERMS-27DEC01CAP,KXMLBCBATERMS,Will the new Pro Baseball CBA include a hard salary cap?,,evento_no_identificado/otro
