@@ -7520,38 +7520,38 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560686,2026-12-12,Ipswich Town,Newcastle,,,,Primer gol: local,0.4707
 560686,2026-12-12,Ipswich Town,Newcastle,,,,Primer gol: visita,0.4871
 560686,2026-12-12,Ipswich Town,Newcastle,,,,Primer gol: ninguno,0.0421
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 1+,0.9755
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 1+,0.9909
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 2+,0.8945
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 2+,0.9541
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 3+,0.7519
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 3+,0.8742
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 4+,0.5749
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 4+,0.752
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 5+,0.4009
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 5+,0.6042
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 6+,0.2568
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 6+,0.4536
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 7+,0.1524
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 7+,0.3194
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 8+,0.0845
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 8+,0.2118
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 9+,0.0441
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 9+,0.1331
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 10+,0.0218
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 10+,0.0796
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 11+,0.0103
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 11+,0.0455
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners local: 12+,0.0046
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Corners visita: 12+,0.025
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Más de 7.5 corners totales,0.7109
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Más de 8.5 corners totales,0.5999
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Más de 9.5 corners totales,0.4858
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Más de 10.5 corners totales,0.3774
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Más de 11.5 corners totales,0.2816
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Más de 12.5 corners totales,0.202
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Más de 13.5 corners totales,0.1396
-560686,2026-12-12,Ipswich Town,Newcastle,,,,Más de 14.5 corners totales,0.0931
+560686,2026-12-12,Ipswich Town,Newcastle,1.0,,,Corners local: 1+,0.9755
+560686,2026-12-12,Ipswich Town,Newcastle,1.0,,,Corners visita: 1+,0.9909
+560686,2026-12-12,Ipswich Town,Newcastle,1.0,,,Corners local: 2+,0.8945
+560686,2026-12-12,Ipswich Town,Newcastle,1.0,,,Corners visita: 2+,0.9541
+560686,2026-12-12,Ipswich Town,Newcastle,1.0,,,Corners local: 3+,0.7519
+560686,2026-12-12,Ipswich Town,Newcastle,1.0,,,Corners visita: 3+,0.8742
+560686,2026-12-12,Ipswich Town,Newcastle,1.0,,,Corners local: 4+,0.5749
+560686,2026-12-12,Ipswich Town,Newcastle,1.0,,,Corners visita: 4+,0.752
+560686,2026-12-12,Ipswich Town,Newcastle,1.0,,,Corners local: 5+,0.4009
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners visita: 5+,0.6042
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners local: 6+,0.2568
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners visita: 6+,0.4536
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners local: 7+,0.1524
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners visita: 7+,0.3194
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners local: 8+,0.0845
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners visita: 8+,0.2118
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners local: 9+,0.0441
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners visita: 9+,0.1331
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners local: 10+,0.0218
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners visita: 10+,0.0796
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners local: 11+,0.0103
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners visita: 11+,0.0455
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners local: 12+,0.0046
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Corners visita: 12+,0.025
+560686,2026-12-12,Ipswich Town,Newcastle,1.0,,,Más de 7.5 corners totales,0.7109
+560686,2026-12-12,Ipswich Town,Newcastle,1.0,,,Más de 8.5 corners totales,0.5999
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Más de 9.5 corners totales,0.4858
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Más de 10.5 corners totales,0.3774
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Más de 11.5 corners totales,0.2816
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Más de 12.5 corners totales,0.202
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Más de 13.5 corners totales,0.1396
+560686,2026-12-12,Ipswich Town,Newcastle,0.0,,,Más de 14.5 corners totales,0.0931
 560690,2026-12-12,Liverpool,Leeds United,0.0,0.0,0.0,Gana local,0.5279
 560690,2026-12-12,Liverpool,Leeds United,1.0,0.0,0.0,Empate,0.2372
 560690,2026-12-12,Liverpool,Leeds United,0.0,0.0,0.0,Gana visita,0.235
@@ -7603,38 +7603,38 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560690,2026-12-12,Liverpool,Leeds United,,,,Primer gol: local,0.58
 560690,2026-12-12,Liverpool,Leeds United,,,,Primer gol: visita,0.3598
 560690,2026-12-12,Liverpool,Leeds United,,,,Primer gol: ninguno,0.0602
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 1+,0.9954
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 1+,0.9635
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 2+,0.9746
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 2+,0.8545
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 3+,0.924
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 3+,0.6811
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 4+,0.837
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 4+,0.4867
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 5+,0.7188
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 5+,0.3141
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 6+,0.5835
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 6+,0.185
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 7+,0.448
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 7+,0.1005
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 8+,0.3262
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 8+,0.0508
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 9+,0.226
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 9+,0.0242
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 10+,0.1496
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 10+,0.0109
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 11+,0.0949
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 11+,0.0047
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners local: 12+,0.0579
-560690,2026-12-12,Liverpool,Leeds United,,,,Corners visita: 12+,0.0019
-560690,2026-12-12,Liverpool,Leeds United,,,,Más de 7.5 corners totales,0.748
-560690,2026-12-12,Liverpool,Leeds United,,,,Más de 8.5 corners totales,0.6442
-560690,2026-12-12,Liverpool,Leeds United,,,,Más de 9.5 corners totales,0.534
-560690,2026-12-12,Liverpool,Leeds United,,,,Más de 10.5 corners totales,0.4258
-560690,2026-12-12,Liverpool,Leeds United,,,,Más de 11.5 corners totales,0.3268
-560690,2026-12-12,Liverpool,Leeds United,,,,Más de 12.5 corners totales,0.2417
-560690,2026-12-12,Liverpool,Leeds United,,,,Más de 13.5 corners totales,0.1725
-560690,2026-12-12,Liverpool,Leeds United,,,,Más de 14.5 corners totales,0.119
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners local: 1+,0.9954
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners visita: 1+,0.9635
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners local: 2+,0.9746
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners visita: 2+,0.8545
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners local: 3+,0.924
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners visita: 3+,0.6811
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners local: 4+,0.837
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners visita: 4+,0.4867
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners local: 5+,0.7188
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners visita: 5+,0.3141
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners local: 6+,0.5835
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners visita: 6+,0.185
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners local: 7+,0.448
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners visita: 7+,0.1005
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners local: 8+,0.3262
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners visita: 8+,0.0508
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Corners local: 9+,0.226
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners visita: 9+,0.0242
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners local: 10+,0.1496
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners visita: 10+,0.0109
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners local: 11+,0.0949
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners visita: 11+,0.0047
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners local: 12+,0.0579
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Corners visita: 12+,0.0019
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Más de 7.5 corners totales,0.748
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Más de 8.5 corners totales,0.6442
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Más de 9.5 corners totales,0.534
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Más de 10.5 corners totales,0.4258
+560690,2026-12-12,Liverpool,Leeds United,1.0,,,Más de 11.5 corners totales,0.3268
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Más de 12.5 corners totales,0.2417
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Más de 13.5 corners totales,0.1725
+560690,2026-12-12,Liverpool,Leeds United,0.0,,,Más de 14.5 corners totales,0.119
 560691,2026-12-12,Fulham,Brentford,0.0,0.0,2.0,Gana local,0.3472
 560691,2026-12-12,Fulham,Brentford,0.0,0.0,2.0,Empate,0.267
 560691,2026-12-12,Fulham,Brentford,1.0,0.0,2.0,Gana visita,0.3858
@@ -7686,38 +7686,38 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560691,2026-12-12,Fulham,Brentford,,,,Primer gol: local,0.446
 560691,2026-12-12,Fulham,Brentford,,,,Primer gol: visita,0.4756
 560691,2026-12-12,Fulham,Brentford,,,,Primer gol: ninguno,0.0785
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 1+,0.9924
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 1+,0.9816
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 2+,0.9606
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 2+,0.9165
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 3+,0.8893
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 3+,0.7943
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 4+,0.7769
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 4+,0.6323
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 5+,0.6364
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 5+,0.4623
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 6+,0.4886
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 6+,0.312
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 7+,0.3526
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 7+,0.1957
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 8+,0.2401
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 8+,0.115
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 9+,0.155
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 9+,0.0637
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 10+,0.0954
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 10+,0.0335
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 11+,0.0561
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 11+,0.0168
-560691,2026-12-12,Fulham,Brentford,,,,Corners local: 12+,0.0317
-560691,2026-12-12,Fulham,Brentford,,,,Corners visita: 12+,0.0081
-560691,2026-12-12,Fulham,Brentford,,,,Más de 7.5 corners totales,0.7627
-560691,2026-12-12,Fulham,Brentford,,,,Más de 8.5 corners totales,0.6613
-560691,2026-12-12,Fulham,Brentford,,,,Más de 9.5 corners totales,0.5519
-560691,2026-12-12,Fulham,Brentford,,,,Más de 10.5 corners totales,0.4432
-560691,2026-12-12,Fulham,Brentford,,,,Más de 11.5 corners totales,0.3425
-560691,2026-12-12,Fulham,Brentford,,,,Más de 12.5 corners totales,0.255
-560691,2026-12-12,Fulham,Brentford,,,,Más de 13.5 corners totales,0.1831
-560691,2026-12-12,Fulham,Brentford,,,,Más de 14.5 corners totales,0.127
+560691,2026-12-12,Fulham,Brentford,1.0,,,Corners local: 1+,0.9924
+560691,2026-12-12,Fulham,Brentford,1.0,,,Corners visita: 1+,0.9816
+560691,2026-12-12,Fulham,Brentford,1.0,,,Corners local: 2+,0.9606
+560691,2026-12-12,Fulham,Brentford,1.0,,,Corners visita: 2+,0.9165
+560691,2026-12-12,Fulham,Brentford,1.0,,,Corners local: 3+,0.8893
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners visita: 3+,0.7943
+560691,2026-12-12,Fulham,Brentford,1.0,,,Corners local: 4+,0.7769
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners visita: 4+,0.6323
+560691,2026-12-12,Fulham,Brentford,1.0,,,Corners local: 5+,0.6364
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners visita: 5+,0.4623
+560691,2026-12-12,Fulham,Brentford,1.0,,,Corners local: 6+,0.4886
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners visita: 6+,0.312
+560691,2026-12-12,Fulham,Brentford,1.0,,,Corners local: 7+,0.3526
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners visita: 7+,0.1957
+560691,2026-12-12,Fulham,Brentford,1.0,,,Corners local: 8+,0.2401
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners visita: 8+,0.115
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners local: 9+,0.155
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners visita: 9+,0.0637
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners local: 10+,0.0954
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners visita: 10+,0.0335
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners local: 11+,0.0561
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners visita: 11+,0.0168
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners local: 12+,0.0317
+560691,2026-12-12,Fulham,Brentford,0.0,,,Corners visita: 12+,0.0081
+560691,2026-12-12,Fulham,Brentford,1.0,,,Más de 7.5 corners totales,0.7627
+560691,2026-12-12,Fulham,Brentford,1.0,,,Más de 8.5 corners totales,0.6613
+560691,2026-12-12,Fulham,Brentford,1.0,,,Más de 9.5 corners totales,0.5519
+560691,2026-12-12,Fulham,Brentford,0.0,,,Más de 10.5 corners totales,0.4432
+560691,2026-12-12,Fulham,Brentford,0.0,,,Más de 11.5 corners totales,0.3425
+560691,2026-12-12,Fulham,Brentford,0.0,,,Más de 12.5 corners totales,0.255
+560691,2026-12-12,Fulham,Brentford,0.0,,,Más de 13.5 corners totales,0.1831
+560691,2026-12-12,Fulham,Brentford,0.0,,,Más de 14.5 corners totales,0.127
 560689,2026-12-12,Man City,Chelsea,0.0,3.0,3.0,Gana local,0.6597
 560689,2026-12-12,Man City,Chelsea,1.0,3.0,3.0,Empate,0.1839
 560689,2026-12-12,Man City,Chelsea,0.0,3.0,3.0,Gana visita,0.1564
@@ -7769,38 +7769,38 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560689,2026-12-12,Man City,Chelsea,,,,Primer gol: local,0.6658
 560689,2026-12-12,Man City,Chelsea,,,,Primer gol: visita,0.3008
 560689,2026-12-12,Man City,Chelsea,,,,Primer gol: ninguno,0.0334
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 1+,0.9937
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 1+,0.9793
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 2+,0.9662
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 2+,0.9079
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 3+,0.9028
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 3+,0.7775
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 4+,0.7996
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 4+,0.609
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 5+,0.6668
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 5+,0.4369
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 6+,0.5227
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 6+,0.2887
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 7+,0.3859
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 7+,0.1771
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 8+,0.2694
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 8+,0.1016
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 9+,0.1785
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 9+,0.055
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 10+,0.1128
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 10+,0.0282
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 11+,0.0682
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 11+,0.0138
-560689,2026-12-12,Man City,Chelsea,,,,Corners local: 12+,0.0397
-560689,2026-12-12,Man City,Chelsea,,,,Corners visita: 12+,0.0065
-560689,2026-12-12,Man City,Chelsea,,,,Más de 7.5 corners totales,0.7695
-560689,2026-12-12,Man City,Chelsea,,,,Más de 8.5 corners totales,0.6696
-560689,2026-12-12,Man City,Chelsea,,,,Más de 9.5 corners totales,0.5612
-560689,2026-12-12,Man City,Chelsea,,,,Más de 10.5 corners totales,0.4528
-560689,2026-12-12,Man City,Chelsea,,,,Más de 11.5 corners totales,0.3518
-560689,2026-12-12,Man City,Chelsea,,,,Más de 12.5 corners totales,0.2634
-560689,2026-12-12,Man City,Chelsea,,,,Más de 13.5 corners totales,0.1903
-560689,2026-12-12,Man City,Chelsea,,,,Más de 14.5 corners totales,0.1328
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 1+,0.9937
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners visita: 1+,0.9793
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 2+,0.9662
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners visita: 2+,0.9079
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 3+,0.9028
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners visita: 3+,0.7775
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 4+,0.7996
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners visita: 4+,0.609
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 5+,0.6668
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners visita: 5+,0.4369
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 6+,0.5227
+560689,2026-12-12,Man City,Chelsea,0.0,,,Corners visita: 6+,0.2887
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 7+,0.3859
+560689,2026-12-12,Man City,Chelsea,0.0,,,Corners visita: 7+,0.1771
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 8+,0.2694
+560689,2026-12-12,Man City,Chelsea,0.0,,,Corners visita: 8+,0.1016
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 9+,0.1785
+560689,2026-12-12,Man City,Chelsea,0.0,,,Corners visita: 9+,0.055
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 10+,0.1128
+560689,2026-12-12,Man City,Chelsea,0.0,,,Corners visita: 10+,0.0282
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 11+,0.0682
+560689,2026-12-12,Man City,Chelsea,0.0,,,Corners visita: 11+,0.0138
+560689,2026-12-12,Man City,Chelsea,1.0,,,Corners local: 12+,0.0397
+560689,2026-12-12,Man City,Chelsea,0.0,,,Corners visita: 12+,0.0065
+560689,2026-12-12,Man City,Chelsea,1.0,,,Más de 7.5 corners totales,0.7695
+560689,2026-12-12,Man City,Chelsea,1.0,,,Más de 8.5 corners totales,0.6696
+560689,2026-12-12,Man City,Chelsea,1.0,,,Más de 9.5 corners totales,0.5612
+560689,2026-12-12,Man City,Chelsea,1.0,,,Más de 10.5 corners totales,0.4528
+560689,2026-12-12,Man City,Chelsea,1.0,,,Más de 11.5 corners totales,0.3518
+560689,2026-12-12,Man City,Chelsea,1.0,,,Más de 12.5 corners totales,0.2634
+560689,2026-12-12,Man City,Chelsea,1.0,,,Más de 13.5 corners totales,0.1903
+560689,2026-12-12,Man City,Chelsea,1.0,,,Más de 14.5 corners totales,0.1328
 560682,2026-12-13,Sunderland,Nottingham,0.0,2.0,2.0,Gana local,0.378
 560682,2026-12-13,Sunderland,Nottingham,1.0,2.0,2.0,Empate,0.2952
 560682,2026-12-13,Sunderland,Nottingham,0.0,2.0,2.0,Gana visita,0.3268
@@ -7852,38 +7852,38 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560682,2026-12-13,Sunderland,Nottingham,,,,Primer gol: local,0.4622
 560682,2026-12-13,Sunderland,Nottingham,,,,Primer gol: visita,0.4208
 560682,2026-12-13,Sunderland,Nottingham,,,,Primer gol: ninguno,0.117
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 1+,0.9707
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 1+,0.984
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 2+,0.8778
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 2+,0.9256
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 3+,0.7215
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 3+,0.8126
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 4+,0.5359
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 4+,0.6582
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 5+,0.3614
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 5+,0.4913
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 6+,0.2232
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 6+,0.3393
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 7+,0.1275
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 7+,0.2182
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 8+,0.0679
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 8+,0.1316
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 9+,0.034
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 9+,0.0749
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 10+,0.0162
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 10+,0.0404
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 11+,0.0073
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 11+,0.0208
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners local: 12+,0.0032
-560682,2026-12-13,Sunderland,Nottingham,,,,Corners visita: 12+,0.0103
-560682,2026-12-13,Sunderland,Nottingham,,,,Más de 7.5 corners totales,0.6106
-560682,2026-12-13,Sunderland,Nottingham,,,,Más de 8.5 corners totales,0.4885
-560682,2026-12-13,Sunderland,Nottingham,,,,Más de 9.5 corners totales,0.3728
-560682,2026-12-13,Sunderland,Nottingham,,,,Más de 10.5 corners totales,0.2718
-560682,2026-12-13,Sunderland,Nottingham,,,,Más de 11.5 corners totales,0.1896
-560682,2026-12-13,Sunderland,Nottingham,,,,Más de 12.5 corners totales,0.1268
-560682,2026-12-13,Sunderland,Nottingham,,,,Más de 13.5 corners totales,0.0815
-560682,2026-12-13,Sunderland,Nottingham,,,,Más de 14.5 corners totales,0.0504
+560682,2026-12-13,Sunderland,Nottingham,1.0,,,Corners local: 1+,0.9707
+560682,2026-12-13,Sunderland,Nottingham,1.0,,,Corners visita: 1+,0.984
+560682,2026-12-13,Sunderland,Nottingham,1.0,,,Corners local: 2+,0.8778
+560682,2026-12-13,Sunderland,Nottingham,1.0,,,Corners visita: 2+,0.9256
+560682,2026-12-13,Sunderland,Nottingham,1.0,,,Corners local: 3+,0.7215
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners visita: 3+,0.8126
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners local: 4+,0.5359
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners visita: 4+,0.6582
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners local: 5+,0.3614
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners visita: 5+,0.4913
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners local: 6+,0.2232
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners visita: 6+,0.3393
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners local: 7+,0.1275
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners visita: 7+,0.2182
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners local: 8+,0.0679
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners visita: 8+,0.1316
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners local: 9+,0.034
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners visita: 9+,0.0749
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners local: 10+,0.0162
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners visita: 10+,0.0404
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners local: 11+,0.0073
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners visita: 11+,0.0208
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners local: 12+,0.0032
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Corners visita: 12+,0.0103
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Más de 7.5 corners totales,0.6106
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Más de 8.5 corners totales,0.4885
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Más de 9.5 corners totales,0.3728
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Más de 10.5 corners totales,0.2718
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Más de 11.5 corners totales,0.1896
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Más de 12.5 corners totales,0.1268
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Más de 13.5 corners totales,0.0815
+560682,2026-12-13,Sunderland,Nottingham,0.0,,,Más de 14.5 corners totales,0.0504
 560685,2026-12-13,Brighton Hove,Everton,1.0,2.0,1.0,Gana local,0.5464
 560685,2026-12-13,Brighton Hove,Everton,0.0,2.0,1.0,Empate,0.2494
 560685,2026-12-13,Brighton Hove,Everton,0.0,2.0,1.0,Gana visita,0.2042
@@ -7935,38 +7935,38 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560685,2026-12-13,Brighton Hove,Everton,,,,Primer gol: local,0.5935
 560685,2026-12-13,Brighton Hove,Everton,,,,Primer gol: visita,0.323
 560685,2026-12-13,Brighton Hove,Everton,,,,Primer gol: ninguno,0.0835
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 1+,0.9922
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 1+,0.9705
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 2+,0.9594
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 2+,0.8772
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 3+,0.8866
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 3+,0.7204
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 4+,0.7724
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 4+,0.5345
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 5+,0.6305
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 5+,0.36
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 6+,0.4821
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 6+,0.2221
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 7+,0.3463
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 7+,0.1267
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 8+,0.2347
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 8+,0.0674
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 9+,0.1508
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 9+,0.0337
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 10+,0.0923
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 10+,0.016
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 11+,0.054
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 11+,0.0072
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners local: 12+,0.0304
-560685,2026-12-13,Brighton Hove,Everton,,,,Corners visita: 12+,0.0031
-560685,2026-12-13,Brighton Hove,Everton,,,,Más de 7.5 corners totales,0.7068
-560685,2026-12-13,Brighton Hove,Everton,,,,Más de 8.5 corners totales,0.5954
-560685,2026-12-13,Brighton Hove,Everton,,,,Más de 9.5 corners totales,0.4812
-560685,2026-12-13,Brighton Hove,Everton,,,,Más de 10.5 corners totales,0.3731
-560685,2026-12-13,Brighton Hove,Everton,,,,Más de 11.5 corners totales,0.2778
-560685,2026-12-13,Brighton Hove,Everton,,,,Más de 12.5 corners totales,0.199
-560685,2026-12-13,Brighton Hove,Everton,,,,Más de 13.5 corners totales,0.1373
-560685,2026-12-13,Brighton Hove,Everton,,,,Más de 14.5 corners totales,0.0914
+560685,2026-12-13,Brighton Hove,Everton,1.0,,,Corners local: 1+,0.9922
+560685,2026-12-13,Brighton Hove,Everton,1.0,,,Corners visita: 1+,0.9705
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners local: 2+,0.9594
+560685,2026-12-13,Brighton Hove,Everton,1.0,,,Corners visita: 2+,0.8772
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners local: 3+,0.8866
+560685,2026-12-13,Brighton Hove,Everton,1.0,,,Corners visita: 3+,0.7204
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners local: 4+,0.7724
+560685,2026-12-13,Brighton Hove,Everton,1.0,,,Corners visita: 4+,0.5345
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners local: 5+,0.6305
+560685,2026-12-13,Brighton Hove,Everton,1.0,,,Corners visita: 5+,0.36
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners local: 6+,0.4821
+560685,2026-12-13,Brighton Hove,Everton,1.0,,,Corners visita: 6+,0.2221
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners local: 7+,0.3463
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners visita: 7+,0.1267
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners local: 8+,0.2347
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners visita: 8+,0.0674
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners local: 9+,0.1508
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners visita: 9+,0.0337
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners local: 10+,0.0923
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners visita: 10+,0.016
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners local: 11+,0.054
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners visita: 11+,0.0072
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners local: 12+,0.0304
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Corners visita: 12+,0.0031
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Más de 7.5 corners totales,0.7068
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Más de 8.5 corners totales,0.5954
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Más de 9.5 corners totales,0.4812
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Más de 10.5 corners totales,0.3731
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Más de 11.5 corners totales,0.2778
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Más de 12.5 corners totales,0.199
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Más de 13.5 corners totales,0.1373
+560685,2026-12-13,Brighton Hove,Everton,0.0,,,Más de 14.5 corners totales,0.0914
 560688,2026-12-13,Arsenal,Bournemouth,1.0,4.0,1.0,Gana local,0.6466
 560688,2026-12-13,Arsenal,Bournemouth,0.0,4.0,1.0,Empate,0.212
 560688,2026-12-13,Arsenal,Bournemouth,0.0,4.0,1.0,Gana visita,0.1414
@@ -8018,38 +8018,38 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560688,2026-12-13,Arsenal,Bournemouth,,,,Primer gol: local,0.6664
 560688,2026-12-13,Arsenal,Bournemouth,,,,Primer gol: visita,0.265
 560688,2026-12-13,Arsenal,Bournemouth,,,,Primer gol: ninguno,0.0686
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 1+,0.9938
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 1+,0.962
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 2+,0.9666
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 2+,0.8497
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 3+,0.9039
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 3+,0.6732
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 4+,0.8016
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 4+,0.4774
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 5+,0.6694
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 5+,0.3054
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 6+,0.5257
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 6+,0.1782
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 7+,0.3889
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 7+,0.0959
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 8+,0.272
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 8+,0.048
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 9+,0.1806
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 9+,0.0226
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 10+,0.1144
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 10+,0.0101
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 11+,0.0694
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 11+,0.0043
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners local: 12+,0.0404
-560688,2026-12-13,Arsenal,Bournemouth,,,,Corners visita: 12+,0.0017
-560688,2026-12-13,Arsenal,Bournemouth,,,,Más de 7.5 corners totales,0.7059
-560688,2026-12-13,Arsenal,Bournemouth,,,,Más de 8.5 corners totales,0.5946
-560688,2026-12-13,Arsenal,Bournemouth,,,,Más de 9.5 corners totales,0.4807
-560688,2026-12-13,Arsenal,Bournemouth,,,,Más de 10.5 corners totales,0.373
-560688,2026-12-13,Arsenal,Bournemouth,,,,Más de 11.5 corners totales,0.278
-560688,2026-12-13,Arsenal,Bournemouth,,,,Más de 12.5 corners totales,0.1994
-560688,2026-12-13,Arsenal,Bournemouth,,,,Más de 13.5 corners totales,0.1378
-560688,2026-12-13,Arsenal,Bournemouth,,,,Más de 14.5 corners totales,0.0919
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Corners local: 1+,0.9938
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Corners visita: 1+,0.962
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Corners local: 2+,0.9666
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Corners visita: 2+,0.8497
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Corners local: 3+,0.9039
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Corners visita: 3+,0.6732
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Corners local: 4+,0.8016
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Corners visita: 4+,0.4774
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Corners local: 5+,0.6694
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Corners visita: 5+,0.3054
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners local: 6+,0.5257
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Corners visita: 6+,0.1782
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners local: 7+,0.3889
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners visita: 7+,0.0959
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners local: 8+,0.272
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners visita: 8+,0.048
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners local: 9+,0.1806
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners visita: 9+,0.0226
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners local: 10+,0.1144
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners visita: 10+,0.0101
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners local: 11+,0.0694
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners visita: 11+,0.0043
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners local: 12+,0.0404
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Corners visita: 12+,0.0017
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Más de 7.5 corners totales,0.7059
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Más de 8.5 corners totales,0.5946
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Más de 9.5 corners totales,0.4807
+560688,2026-12-13,Arsenal,Bournemouth,1.0,,,Más de 10.5 corners totales,0.373
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Más de 11.5 corners totales,0.278
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Más de 12.5 corners totales,0.1994
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Más de 13.5 corners totales,0.1378
+560688,2026-12-13,Arsenal,Bournemouth,0.0,,,Más de 14.5 corners totales,0.0919
 560687,2026-12-13,Coventry City,Aston Villa,0.0,0.0,6.0,Gana local,0.3143
 560687,2026-12-13,Coventry City,Aston Villa,0.0,0.0,6.0,Empate,0.2388
 560687,2026-12-13,Coventry City,Aston Villa,1.0,0.0,6.0,Gana visita,0.4469
@@ -8101,38 +8101,38 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560687,2026-12-13,Coventry City,Aston Villa,,,,Primer gol: local,0.4281
 560687,2026-12-13,Coventry City,Aston Villa,,,,Primer gol: visita,0.5235
 560687,2026-12-13,Coventry City,Aston Villa,,,,Primer gol: ninguno,0.0485
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 1+,0.9784
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 1+,0.9844
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 2+,0.9048
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 2+,0.9274
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 3+,0.7713
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 3+,0.8164
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 4+,0.6007
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 4+,0.6638
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 5+,0.428
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 5+,0.4977
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 6+,0.2807
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 6+,0.3454
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 7+,0.1708
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 7+,0.2233
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 8+,0.0972
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 8+,0.1354
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 9+,0.0521
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 9+,0.0775
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 10+,0.0265
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 10+,0.0421
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 11+,0.0128
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 11+,0.0218
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners local: 12+,0.006
-560687,2026-12-13,Coventry City,Aston Villa,,,,Corners visita: 12+,0.0109
-560687,2026-12-13,Coventry City,Aston Villa,,,,Más de 7.5 corners totales,0.6568
-560687,2026-12-13,Coventry City,Aston Villa,,,,Más de 8.5 corners totales,0.5386
-560687,2026-12-13,Coventry City,Aston Villa,,,,Más de 9.5 corners totales,0.4223
-560687,2026-12-13,Coventry City,Aston Villa,,,,Más de 10.5 corners totales,0.3169
-560687,2026-12-13,Coventry City,Aston Villa,,,,Más de 11.5 corners totales,0.2278
-560687,2026-12-13,Coventry City,Aston Villa,,,,Más de 12.5 corners totales,0.1572
-560687,2026-12-13,Coventry City,Aston Villa,,,,Más de 13.5 corners totales,0.1043
-560687,2026-12-13,Coventry City,Aston Villa,,,,Más de 14.5 corners totales,0.0667
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Corners local: 1+,0.9784
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Corners visita: 1+,0.9844
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Corners local: 2+,0.9048
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Corners visita: 2+,0.9274
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Corners local: 3+,0.7713
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Corners visita: 3+,0.8164
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Corners local: 4+,0.6007
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Corners visita: 4+,0.6638
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners local: 5+,0.428
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Corners visita: 5+,0.4977
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners local: 6+,0.2807
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Corners visita: 6+,0.3454
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners local: 7+,0.1708
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners visita: 7+,0.2233
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners local: 8+,0.0972
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners visita: 8+,0.1354
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners local: 9+,0.0521
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners visita: 9+,0.0775
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners local: 10+,0.0265
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners visita: 10+,0.0421
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners local: 11+,0.0128
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners visita: 11+,0.0218
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners local: 12+,0.006
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Corners visita: 12+,0.0109
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Más de 7.5 corners totales,0.6568
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Más de 8.5 corners totales,0.5386
+560687,2026-12-13,Coventry City,Aston Villa,1.0,,,Más de 9.5 corners totales,0.4223
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Más de 10.5 corners totales,0.3169
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Más de 11.5 corners totales,0.2278
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Más de 12.5 corners totales,0.1572
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Más de 13.5 corners totales,0.1043
+560687,2026-12-13,Coventry City,Aston Villa,0.0,,,Más de 14.5 corners totales,0.0667
 560683,2026-12-13,Crystal Palace,Man United,1.0,2.0,1.0,Gana local,0.3222
 560683,2026-12-13,Crystal Palace,Man United,0.0,2.0,1.0,Empate,0.234
 560683,2026-12-13,Crystal Palace,Man United,0.0,2.0,1.0,Gana visita,0.4438
@@ -8184,38 +8184,38 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560683,2026-12-13,Crystal Palace,Man United,,,,Primer gol: local,0.4354
 560683,2026-12-13,Crystal Palace,Man United,,,,Primer gol: visita,0.5216
 560683,2026-12-13,Crystal Palace,Man United,,,,Primer gol: ninguno,0.043
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 1+,0.9791
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 1+,0.9896
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 2+,0.9073
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 2+,0.9481
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 3+,0.7762
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 3+,0.8608
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 4+,0.6073
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 4+,0.7307
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 5+,0.435
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 5+,0.5775
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 6+,0.287
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 6+,0.4254
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 7+,0.1758
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 7+,0.2933
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 8+,0.1007
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 8+,0.1903
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 9+,0.0544
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 9+,0.1168
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 10+,0.0278
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 10+,0.0682
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 11+,0.0136
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 11+,0.0381
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners local: 12+,0.0064
-560683,2026-12-13,Crystal Palace,Man United,,,,Corners visita: 12+,0.0204
-560683,2026-12-13,Crystal Palace,Man United,,,,Más de 7.5 corners totales,0.7121
-560683,2026-12-13,Crystal Palace,Man United,,,,Más de 8.5 corners totales,0.6012
-560683,2026-12-13,Crystal Palace,Man United,,,,Más de 9.5 corners totales,0.487
-560683,2026-12-13,Crystal Palace,Man United,,,,Más de 10.5 corners totales,0.3784
-560683,2026-12-13,Crystal Palace,Man United,,,,Más de 11.5 corners totales,0.2824
-560683,2026-12-13,Crystal Palace,Man United,,,,Más de 12.5 corners totales,0.2026
-560683,2026-12-13,Crystal Palace,Man United,,,,Más de 13.5 corners totales,0.14
-560683,2026-12-13,Crystal Palace,Man United,,,,Más de 14.5 corners totales,0.0933
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 1+,0.9791
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Corners visita: 1+,0.9896
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 2+,0.9073
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Corners visita: 2+,0.9481
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 3+,0.7762
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Corners visita: 3+,0.8608
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 4+,0.6073
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Corners visita: 4+,0.7307
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 5+,0.435
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Corners visita: 5+,0.5775
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 6+,0.287
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Corners visita: 6+,0.4254
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 7+,0.1758
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Corners visita: 7+,0.2933
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 8+,0.1007
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Corners visita: 8+,0.1903
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 9+,0.0544
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Corners visita: 9+,0.1168
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 10+,0.0278
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Corners visita: 10+,0.0682
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 11+,0.0136
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners visita: 11+,0.0381
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners local: 12+,0.0064
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Corners visita: 12+,0.0204
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Más de 7.5 corners totales,0.7121
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Más de 8.5 corners totales,0.6012
+560683,2026-12-13,Crystal Palace,Man United,1.0,,,Más de 9.5 corners totales,0.487
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Más de 10.5 corners totales,0.3784
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Más de 11.5 corners totales,0.2824
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Más de 12.5 corners totales,0.2026
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Más de 13.5 corners totales,0.14
+560683,2026-12-13,Crystal Palace,Man United,0.0,,,Más de 14.5 corners totales,0.0933
 560684,2026-12-14,Hull City,Tottenham,,,,Gana local,0.5128
 560684,2026-12-14,Hull City,Tottenham,,,,Empate,0.2622
 560684,2026-12-14,Hull City,Tottenham,,,,Gana visita,0.225
@@ -9046,3 +9046,86 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560699,2026-12-20,Arsenal,Man United,,,,Más de 12.5 corners totales,0.173
 560699,2026-12-20,Arsenal,Man United,,,,Más de 13.5 corners totales,0.1169
 560699,2026-12-20,Arsenal,Man United,,,,Más de 14.5 corners totales,0.0763
+560701,2026-12-21,Chelsea,Aston Villa,,,,Gana local,0.4504
+560701,2026-12-21,Chelsea,Aston Villa,,,,Empate,0.2291
+560701,2026-12-21,Chelsea,Aston Villa,,,,Gana visita,0.3205
+560701,2026-12-21,Chelsea,Aston Villa,,,,Ambos marcan,0.6416
+560701,2026-12-21,Chelsea,Aston Villa,,,,Local gana por más de 1.5,0.2422
+560701,2026-12-21,Chelsea,Aston Villa,,,,Visita gana por más de 1.5,0.1482
+560701,2026-12-21,Chelsea,Aston Villa,,,,Local gana por más de 2.5,0.1064
+560701,2026-12-21,Chelsea,Aston Villa,,,,Visita gana por más de 2.5,0.0552
+560701,2026-12-21,Chelsea,Aston Villa,,,,Local gana por más de 3.5,0.0389
+560701,2026-12-21,Chelsea,Aston Villa,,,,Visita gana por más de 3.5,0.017
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 1.5 goles,0.8363
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 2.5 goles,0.6322
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 3.5 goles,0.4105
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 4.5 goles,0.2299
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 5.5 goles,0.1122
+560701,2026-12-21,Chelsea,Aston Villa,,,,Local más de 0.5 goles,0.8319
+560701,2026-12-21,Chelsea,Aston Villa,,,,Visita más de 0.5 goles,0.7713
+560701,2026-12-21,Chelsea,Aston Villa,,,,Local más de 1.5 goles,0.5321
+560701,2026-12-21,Chelsea,Aston Villa,,,,Visita más de 1.5 goles,0.4339
+560701,2026-12-21,Chelsea,Aston Villa,,,,Local más de 2.5 goles,0.2649
+560701,2026-12-21,Chelsea,Aston Villa,,,,Visita más de 2.5 goles,0.185
+560701,2026-12-21,Chelsea,Aston Villa,,,,Local más de 3.5 goles,0.106
+560701,2026-12-21,Chelsea,Aston Villa,,,,Visita más de 3.5 goles,0.0626
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 0-0,0.0384
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 0-1,0.0567
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 0-2,0.0418
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 0-3,0.0206
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 0-4,0.0076
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 1-0,0.0686
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 1-1,0.1011
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 1-2,0.0746
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 1-3,0.0367
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 1-4,0.0135
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 2-0,0.0611
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 2-1,0.0902
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 2-2,0.0665
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 2-3,0.0327
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 2-4,0.0121
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 3-0,0.0363
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 3-1,0.0536
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 3-2,0.0395
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 3-3,0.0194
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 3-4,0.0072
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 4-0,0.0162
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 4-1,0.0239
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 4-2,0.0176
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 4-3,0.0087
+560701,2026-12-21,Chelsea,Aston Villa,,,,Marcador 4-4,0.0032
+560701,2026-12-21,Chelsea,Aston Villa,,,,Primer gol: local,0.5262
+560701,2026-12-21,Chelsea,Aston Villa,,,,Primer gol: visita,0.4354
+560701,2026-12-21,Chelsea,Aston Villa,,,,Primer gol: ninguno,0.0384
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 1+,0.9946
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 1+,0.9778
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 2+,0.9704
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 2+,0.9024
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 3+,0.9132
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 3+,0.7669
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 4+,0.8178
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 4+,0.5947
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 5+,0.6918
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 5+,0.4216
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 6+,0.5515
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 6+,0.275
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 7+,0.4149
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 7+,0.1664
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 8+,0.2955
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 8+,0.0941
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 9+,0.2001
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 9+,0.0502
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 10+,0.1292
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 10+,0.0253
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 11+,0.08
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 11+,0.0122
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners local: 12+,0.0476
+560701,2026-12-21,Chelsea,Aston Villa,,,,Corners visita: 12+,0.0056
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 7.5 corners totales,0.7785
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 8.5 corners totales,0.6807
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 9.5 corners totales,0.5738
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 10.5 corners totales,0.4659
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 11.5 corners totales,0.3645
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 12.5 corners totales,0.2749
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 13.5 corners totales,0.2001
+560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 14.5 corners totales,0.1408
