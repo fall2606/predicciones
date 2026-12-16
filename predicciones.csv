@@ -8216,89 +8216,89 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560683,2026-12-13,Crystal Palace,Man United,0.0,,,Más de 12.5 corners totales,0.2026
 560683,2026-12-13,Crystal Palace,Man United,0.0,,,Más de 13.5 corners totales,0.14
 560683,2026-12-13,Crystal Palace,Man United,0.0,,,Más de 14.5 corners totales,0.0933
-560684,2026-12-14,Hull City,Tottenham,,,,Gana local,0.5128
-560684,2026-12-14,Hull City,Tottenham,,,,Empate,0.2622
-560684,2026-12-14,Hull City,Tottenham,,,,Gana visita,0.225
-560684,2026-12-14,Hull City,Tottenham,,,,Ambos marcan,0.4571
-560684,2026-12-14,Hull City,Tottenham,,,,Local gana por más de 1.5,0.2609
-560684,2026-12-14,Hull City,Tottenham,,,,Visita gana por más de 1.5,0.0746
-560684,2026-12-14,Hull City,Tottenham,,,,Local gana por más de 2.5,0.1044
-560684,2026-12-14,Hull City,Tottenham,,,,Visita gana por más de 2.5,0.0188
-560684,2026-12-14,Hull City,Tottenham,,,,Local gana por más de 3.5,0.0339
-560684,2026-12-14,Hull City,Tottenham,,,,Visita gana por más de 3.5,0.0038
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 1.5 goles,0.6878
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 2.5 goles,0.4258
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 3.5 goles,0.2177
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 4.5 goles,0.0937
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 5.5 goles,0.0347
-560684,2026-12-14,Hull City,Tottenham,,,,Local más de 0.5 goles,0.7751
-560684,2026-12-14,Hull City,Tottenham,,,,Visita más de 0.5 goles,0.5897
-560684,2026-12-14,Hull City,Tottenham,,,,Local más de 1.5 goles,0.4395
-560684,2026-12-14,Hull City,Tottenham,,,,Visita más de 1.5 goles,0.2242
-560684,2026-12-14,Hull City,Tottenham,,,,Local más de 2.5 goles,0.1892
-560684,2026-12-14,Hull City,Tottenham,,,,Visita más de 2.5 goles,0.0614
-560684,2026-12-14,Hull City,Tottenham,,,,Local más de 3.5 goles,0.0647
-560684,2026-12-14,Hull City,Tottenham,,,,Visita más de 3.5 goles,0.013
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 0-0,0.0923
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 0-1,0.0822
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 0-2,0.0366
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 0-3,0.0109
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 0-4,0.0024
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 1-0,0.1377
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 1-1,0.1227
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 1-2,0.0546
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 1-3,0.0162
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 1-4,0.0036
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 2-0,0.1027
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 2-1,0.0915
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 2-2,0.0408
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 2-3,0.0121
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 2-4,0.0027
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 3-0,0.0511
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 3-1,0.0455
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 3-2,0.0203
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 3-3,0.006
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 3-4,0.0013
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 4-0,0.0191
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 4-1,0.017
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 4-2,0.0076
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 4-3,0.0022
-560684,2026-12-14,Hull City,Tottenham,,,,Marcador 4-4,0.0005
+560684,2026-12-14,Hull City,Tottenham,1.0,2.0,0.0,Gana local,0.5128
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Empate,0.2622
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Gana visita,0.225
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Ambos marcan,0.4571
+560684,2026-12-14,Hull City,Tottenham,1.0,2.0,0.0,Local gana por más de 1.5,0.2609
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Visita gana por más de 1.5,0.0746
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Local gana por más de 2.5,0.1044
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Visita gana por más de 2.5,0.0188
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Local gana por más de 3.5,0.0339
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Visita gana por más de 3.5,0.0038
+560684,2026-12-14,Hull City,Tottenham,1.0,2.0,0.0,Más de 1.5 goles,0.6878
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Más de 2.5 goles,0.4258
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Más de 3.5 goles,0.2177
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Más de 4.5 goles,0.0937
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Más de 5.5 goles,0.0347
+560684,2026-12-14,Hull City,Tottenham,1.0,2.0,0.0,Local más de 0.5 goles,0.7751
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Visita más de 0.5 goles,0.5897
+560684,2026-12-14,Hull City,Tottenham,1.0,2.0,0.0,Local más de 1.5 goles,0.4395
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Visita más de 1.5 goles,0.2242
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Local más de 2.5 goles,0.1892
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Visita más de 2.5 goles,0.0614
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Local más de 3.5 goles,0.0647
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Visita más de 3.5 goles,0.013
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 0-0,0.0923
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 0-1,0.0822
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 0-2,0.0366
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 0-3,0.0109
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 0-4,0.0024
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 1-0,0.1377
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 1-1,0.1227
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 1-2,0.0546
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 1-3,0.0162
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 1-4,0.0036
+560684,2026-12-14,Hull City,Tottenham,1.0,2.0,0.0,Marcador 2-0,0.1027
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 2-1,0.0915
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 2-2,0.0408
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 2-3,0.0121
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 2-4,0.0027
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 3-0,0.0511
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 3-1,0.0455
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 3-2,0.0203
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 3-3,0.006
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 3-4,0.0013
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 4-0,0.0191
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 4-1,0.017
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 4-2,0.0076
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 4-3,0.0022
+560684,2026-12-14,Hull City,Tottenham,0.0,2.0,0.0,Marcador 4-4,0.0005
 560684,2026-12-14,Hull City,Tottenham,,,,Primer gol: local,0.5684
 560684,2026-12-14,Hull City,Tottenham,,,,Primer gol: visita,0.3394
 560684,2026-12-14,Hull City,Tottenham,,,,Primer gol: ninguno,0.0923
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 1+,0.9788
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 1+,0.9945
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 2+,0.9063
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 2+,0.9699
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 3+,0.7743
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 3+,0.912
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 4+,0.6048
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 4+,0.8156
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 5+,0.4323
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 5+,0.6887
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 6+,0.2846
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 6+,0.548
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 7+,0.1739
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 7+,0.4113
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 8+,0.0994
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 8+,0.2923
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 9+,0.0535
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 9+,0.1973
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 10+,0.0273
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 10+,0.1271
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 11+,0.0133
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 11+,0.0785
-560684,2026-12-14,Hull City,Tottenham,,,,Corners local: 12+,0.0062
-560684,2026-12-14,Hull City,Tottenham,,,,Corners visita: 12+,0.0466
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 7.5 corners totales,0.7814
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 8.5 corners totales,0.6842
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 9.5 corners totales,0.5777
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 10.5 corners totales,0.4699
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 11.5 corners totales,0.3682
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 12.5 corners totales,0.2782
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 13.5 corners totales,0.2029
-560684,2026-12-14,Hull City,Tottenham,,,,Más de 14.5 corners totales,0.1431
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners local: 1+,0.9788
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 1+,0.9945
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners local: 2+,0.9063
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 2+,0.9699
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners local: 3+,0.7743
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 3+,0.912
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners local: 4+,0.6048
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 4+,0.8156
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners local: 5+,0.4323
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 5+,0.6887
+560684,2026-12-14,Hull City,Tottenham,0.0,,,Corners local: 6+,0.2846
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 6+,0.548
+560684,2026-12-14,Hull City,Tottenham,0.0,,,Corners local: 7+,0.1739
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 7+,0.4113
+560684,2026-12-14,Hull City,Tottenham,0.0,,,Corners local: 8+,0.0994
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 8+,0.2923
+560684,2026-12-14,Hull City,Tottenham,0.0,,,Corners local: 9+,0.0535
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 9+,0.1973
+560684,2026-12-14,Hull City,Tottenham,0.0,,,Corners local: 10+,0.0273
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 10+,0.1271
+560684,2026-12-14,Hull City,Tottenham,0.0,,,Corners local: 11+,0.0133
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 11+,0.0785
+560684,2026-12-14,Hull City,Tottenham,0.0,,,Corners local: 12+,0.0062
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Corners visita: 12+,0.0466
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Más de 7.5 corners totales,0.7814
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Más de 8.5 corners totales,0.6842
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Más de 9.5 corners totales,0.5777
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Más de 10.5 corners totales,0.4699
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Más de 11.5 corners totales,0.3682
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Más de 12.5 corners totales,0.2782
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Más de 13.5 corners totales,0.2029
+560684,2026-12-14,Hull City,Tottenham,1.0,,,Más de 14.5 corners totales,0.1431
 560695,2026-12-19,Brentford,Newcastle,,,,Gana local,0.5251
 560695,2026-12-19,Brentford,Newcastle,,,,Empate,0.2345
 560695,2026-12-19,Brentford,Newcastle,,,,Gana visita,0.2405
