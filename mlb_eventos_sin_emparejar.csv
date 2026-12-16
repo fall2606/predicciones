@@ -1,6 +1,26 @@
 event_ticker,series_ticker,title,start_time,motivo
 KXCOACHOUTMLBDATE-27NYY,KXCOACHOUTMLBDATE,Aaron Boone: Out by Date,,mercado_no_partido/futuro_premio_o_prop
 KXMLB-27,KXMLB,2027 Pro Baseball Champion,,mercado_no_partido/futuro_premio_o_prop
+KXMLBBGAME-26DEC170110TITSGP,KXMLBBGAME,Titan Esports Club vs. Saigon Phantom,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC170210LYOGG,KXMLBBGAME,LYON vs. Guangzhou Gaming,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC170310YNDXSGP,KXMLBBGAME,Team Yandex vs. Saigon Phantom,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC170410GGTIT,KXMLBBGAME,Guangzhou Gaming vs. Titan Esports Club,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC170510YNDXLYO,KXMLBBGAME,Team Yandex vs. LYON,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC170610GGSGP,KXMLBBGAME,Guangzhou Gaming vs. Saigon Phantom,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC170710YNDXTIT,KXMLBBGAME,Team Yandex vs. Titan Esports Club,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC170810LYOSGP,KXMLBBGAME,LYON vs. Saigon Phantom,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC170910YNDXGG,KXMLBBGAME,Team Yandex vs. Guangzhou Gaming,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC171010LYOTIT,KXMLBBGAME,LYON vs. Titan Esports Club,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC180110FUTTEN,KXMLBBGAME,FUT Esports vs. Tenacity,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC180210AURLEO,KXMLBBGAME,Aurevia Team vs. Leon Esports TH,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC180310DIATEN,KXMLBBGAME,DianFengYaoGuai vs. Tenacity,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC180410LEOFUT,KXMLBBGAME,Leon Esports TH vs. FUT Esports,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC180510DIAAUR,KXMLBBGAME,DianFengYaoGuai vs. Aurevia Team,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC180610LEOTEN,KXMLBBGAME,Leon Esports TH vs. Tenacity,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC180710DIAFUT,KXMLBBGAME,DianFengYaoGuai vs. FUT Esports,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC180810AURTEN,KXMLBBGAME,Aurevia Team vs. Tenacity,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC180910DIALEO,KXMLBBGAME,DianFengYaoGuai vs. Leon Esports TH,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-26DEC181010AURFUT,KXMLBBGAME,Aurevia Team vs. FUT Esports,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
 KXMLBCAREERHITS-JALTUVE27,KXMLBCAREERHITS,Jose Altuve Career Regular Season Hits,,evento_no_identificado/otro
 KXMLBCAREERHRS-AJUDGE99,KXMLBCAREERHRS,Aaron Judge Career Regular Season Home Runs,,evento_no_identificado/otro
 KXMLBCAREERHRS-SOHTANI17,KXMLBCAREERHRS,Shohei Ohtani Career Regular Season Home Runs,,evento_no_identificado/otro
@@ -33,6 +53,7 @@ KXMLBNEXTTEAM-27RACUNA,KXMLBNEXTTEAM,Ronald Acuna Jr. Next Team,,mercado_no_part
 KXMLBOPENINGDAY-27,KXMLBOPENINGDAY,Pro Baseball · 2027 Regular Season Start Date,,mercado_no_partido/futuro_premio_o_prop
 KXMLBSEASONGAMES-27,KXMLBSEASONGAMES,Pro Baseball · Games Played in the 2027 Season,,mercado_no_partido/futuro_premio_o_prop
 KXMLBTEAMSALE-27JANLAD,KXMLBTEAMSALE,Will the Los Angeles D Pro Baseball team be sold this year?,,mercado_no_partido/futuro_premio_o_prop
+KXMLBWSDECLARE-27DEC01,KXMLBWSDECLARE,Will there be a Pro Baseball champion in the 2027 season?,,mercado_no_partido/futuro_premio_o_prop
 KXNEXTTEAMMLB-27ACHAPMAN,KXNEXTTEAMMLB,Aroldis Chapman's Next Team,,mercado_no_partido/futuro_premio_o_prop
 KXNEXTTEAMMLB-27CWALKER,KXNEXTTEAMMLB,Christian Walker's Next Team,,mercado_no_partido/futuro_premio_o_prop
 KXNEXTTEAMMLB-27FTATIS,KXNEXTTEAMMLB,Fernando Tatis Jr.'s Next Team,,mercado_no_partido/futuro_premio_o_prop
