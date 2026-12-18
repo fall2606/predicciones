@@ -1,12 +1,6 @@
 event_ticker,series_ticker,title,start_time,motivo
 KXCOACHOUTMLBDATE-27NYY,KXCOACHOUTMLBDATE,Aaron Boone: Out by Date,,mercado_no_partido/futuro_premio_o_prop
 KXMLB-27,KXMLB,2027 Pro Baseball Champion,,mercado_no_partido/futuro_premio_o_prop
-KXMLBBGAME-26DEC180210AURLEO,KXMLBBGAME,Aurevia Team vs. Leon Esports TH,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
-KXMLBBGAME-26DEC180310DIATEN,KXMLBBGAME,DianFengYaoGuai vs. Tenacity,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
-KXMLBBGAME-26DEC180410LEOFUT,KXMLBBGAME,Leon Esports TH vs. FUT Esports,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
-KXMLBBGAME-26DEC180510DIAAUR,KXMLBBGAME,DianFengYaoGuai vs. Aurevia Team,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
-KXMLBBGAME-26DEC180610LEOTEN,KXMLBBGAME,Leon Esports TH vs. Tenacity,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
-KXMLBBGAME-26DEC180710DIAFUT,KXMLBBGAME,DianFengYaoGuai vs. FUT Esports,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
 KXMLBBGAME-26DEC180810AURTEN,KXMLBBGAME,Aurevia Team vs. Tenacity,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
 KXMLBBGAME-26DEC180910DIALEO,KXMLBBGAME,DianFengYaoGuai vs. Leon Esports TH,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
 KXMLBBGAME-26DEC181010AURFUT,KXMLBBGAME,Aurevia Team vs. FUT Esports,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
