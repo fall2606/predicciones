@@ -8299,54 +8299,54 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560684,2026-12-14,Hull City,Tottenham,1.0,,,Más de 12.5 corners totales,0.2782
 560684,2026-12-14,Hull City,Tottenham,1.0,,,Más de 13.5 corners totales,0.2029
 560684,2026-12-14,Hull City,Tottenham,1.0,,,Más de 14.5 corners totales,0.1431
-560695,2026-12-19,Brentford,Newcastle,,,,Gana local,0.5251
-560695,2026-12-19,Brentford,Newcastle,,,,Empate,0.2345
-560695,2026-12-19,Brentford,Newcastle,,,,Gana visita,0.2405
-560695,2026-12-19,Brentford,Newcastle,,,,Ambos marcan,0.5578
-560695,2026-12-19,Brentford,Newcastle,,,,Local gana por más de 1.5,0.291
-560695,2026-12-19,Brentford,Newcastle,,,,Visita gana por más de 1.5,0.0921
-560695,2026-12-19,Brentford,Newcastle,,,,Local gana por más de 2.5,0.1303
-560695,2026-12-19,Brentford,Newcastle,,,,Visita gana por más de 2.5,0.0276
-560695,2026-12-19,Brentford,Newcastle,,,,Local gana por más de 3.5,0.0482
-560695,2026-12-19,Brentford,Newcastle,,,,Visita gana por más de 3.5,0.0067
-560695,2026-12-19,Brentford,Newcastle,,,,Más de 1.5 goles,0.7826
-560695,2026-12-19,Brentford,Newcastle,,,,Más de 2.5 goles,0.55
-560695,2026-12-19,Brentford,Newcastle,,,,Más de 3.5 goles,0.3265
-560695,2026-12-19,Brentford,Newcastle,,,,Más de 4.5 goles,0.1654
-560695,2026-12-19,Brentford,Newcastle,,,,Más de 5.5 goles,0.0725
-560695,2026-12-19,Brentford,Newcastle,,,,Local más de 0.5 goles,0.8287
-560695,2026-12-19,Brentford,Newcastle,,,,Visita más de 0.5 goles,0.6731
-560695,2026-12-19,Brentford,Newcastle,,,,Local más de 1.5 goles,0.5265
-560695,2026-12-19,Brentford,Newcastle,,,,Visita más de 1.5 goles,0.3076
-560695,2026-12-19,Brentford,Newcastle,,,,Local más de 2.5 goles,0.2599
-560695,2026-12-19,Brentford,Newcastle,,,,Visita más de 2.5 goles,0.1033
-560695,2026-12-19,Brentford,Newcastle,,,,Local más de 3.5 goles,0.1031
-560695,2026-12-19,Brentford,Newcastle,,,,Visita más de 3.5 goles,0.0271
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 0-0,0.056
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 0-1,0.0626
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 0-2,0.035
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 0-3,0.013
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 0-4,0.0036
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 1-0,0.0988
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 1-1,0.1105
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 1-2,0.0618
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 1-3,0.023
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 1-4,0.0064
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 2-0,0.0872
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 2-1,0.0975
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 2-2,0.0545
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 2-3,0.0203
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 2-4,0.0057
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 3-0,0.0513
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 3-1,0.0573
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 3-2,0.032
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 3-3,0.0119
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 3-4,0.0033
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 4-0,0.0226
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 4-1,0.0253
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 4-2,0.0141
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 4-3,0.0053
-560695,2026-12-19,Brentford,Newcastle,,,,Marcador 4-4,0.0015
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Gana local,0.5251
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Empate,0.2345
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Gana visita,0.2405
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Ambos marcan,0.5578
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Local gana por más de 1.5,0.291
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Visita gana por más de 1.5,0.0921
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Local gana por más de 2.5,0.1303
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Visita gana por más de 2.5,0.0276
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Local gana por más de 3.5,0.0482
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Visita gana por más de 3.5,0.0067
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Más de 1.5 goles,0.7826
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Más de 2.5 goles,0.55
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Más de 3.5 goles,0.3265
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Más de 4.5 goles,0.1654
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Más de 5.5 goles,0.0725
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Local más de 0.5 goles,0.8287
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Visita más de 0.5 goles,0.6731
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Local más de 1.5 goles,0.5265
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Visita más de 1.5 goles,0.3076
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Local más de 2.5 goles,0.2599
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Visita más de 2.5 goles,0.1033
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Local más de 3.5 goles,0.1031
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Visita más de 3.5 goles,0.0271
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 0-0,0.056
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 0-1,0.0626
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 0-2,0.035
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 0-3,0.013
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 0-4,0.0036
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 1-0,0.0988
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 1-1,0.1105
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 1-2,0.0618
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 1-3,0.023
+560695,2026-12-19,Brentford,Newcastle,1.0,1.0,4.0,Marcador 1-4,0.0064
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 2-0,0.0872
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 2-1,0.0975
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 2-2,0.0545
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 2-3,0.0203
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 2-4,0.0057
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 3-0,0.0513
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 3-1,0.0573
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 3-2,0.032
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 3-3,0.0119
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 3-4,0.0033
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 4-0,0.0226
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 4-1,0.0253
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 4-2,0.0141
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 4-3,0.0053
+560695,2026-12-19,Brentford,Newcastle,0.0,1.0,4.0,Marcador 4-4,0.0015
 560695,2026-12-19,Brentford,Newcastle,,,,Primer gol: local,0.5778
 560695,2026-12-19,Brentford,Newcastle,,,,Primer gol: visita,0.3662
 560695,2026-12-19,Brentford,Newcastle,,,,Primer gol: ninguno,0.056
@@ -8382,54 +8382,54 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560695,2026-12-19,Brentford,Newcastle,,,,Más de 12.5 corners totales,0.2726
 560695,2026-12-19,Brentford,Newcastle,,,,Más de 13.5 corners totales,0.1979
 560695,2026-12-19,Brentford,Newcastle,,,,Más de 14.5 corners totales,0.1388
-560692,2026-12-19,Leeds United,Fulham,,,,Gana local,0.4638
-560692,2026-12-19,Leeds United,Fulham,,,,Empate,0.2696
-560692,2026-12-19,Leeds United,Fulham,,,,Gana visita,0.2666
-560692,2026-12-19,Leeds United,Fulham,,,,Ambos marcan,0.4752
-560692,2026-12-19,Leeds United,Fulham,,,,Local gana por más de 1.5,0.2239
-560692,2026-12-19,Leeds United,Fulham,,,,Visita gana por más de 1.5,0.0967
-560692,2026-12-19,Leeds United,Fulham,,,,Local gana por más de 2.5,0.0847
-560692,2026-12-19,Leeds United,Fulham,,,,Visita gana por más de 2.5,0.0268
-560692,2026-12-19,Leeds United,Fulham,,,,Local gana por más de 3.5,0.026
-560692,2026-12-19,Leeds United,Fulham,,,,Visita gana por más de 3.5,0.006
-560692,2026-12-19,Leeds United,Fulham,,,,Más de 1.5 goles,0.691
-560692,2026-12-19,Leeds United,Fulham,,,,Más de 2.5 goles,0.4297
-560692,2026-12-19,Leeds United,Fulham,,,,Más de 3.5 goles,0.2208
-560692,2026-12-19,Leeds United,Fulham,,,,Más de 4.5 goles,0.0956
-560692,2026-12-19,Leeds United,Fulham,,,,Más de 5.5 goles,0.0355
-560692,2026-12-19,Leeds United,Fulham,,,,Local más de 0.5 goles,0.7543
-560692,2026-12-19,Leeds United,Fulham,,,,Visita más de 0.5 goles,0.6299
-560692,2026-12-19,Leeds United,Fulham,,,,Local más de 1.5 goles,0.4094
-560692,2026-12-19,Leeds United,Fulham,,,,Visita más de 1.5 goles,0.2621
-560692,2026-12-19,Leeds United,Fulham,,,,Local más de 2.5 goles,0.1674
-560692,2026-12-19,Leeds United,Fulham,,,,Visita más de 2.5 goles,0.0792
-560692,2026-12-19,Leeds United,Fulham,,,,Local más de 3.5 goles,0.0541
-560692,2026-12-19,Leeds United,Fulham,,,,Visita más de 3.5 goles,0.0186
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 0-0,0.0909
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 0-1,0.0904
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 0-2,0.0449
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 0-3,0.0149
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 0-4,0.0037
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 1-0,0.1276
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 1-1,0.1269
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 1-2,0.0631
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 1-3,0.0209
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 1-4,0.0052
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 2-0,0.0896
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 2-1,0.089
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 2-2,0.0443
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 2-3,0.0147
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 2-4,0.0036
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 3-0,0.0419
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 3-1,0.0417
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 3-2,0.0207
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 3-3,0.0069
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 3-4,0.0017
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 4-0,0.0147
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 4-1,0.0146
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 4-2,0.0073
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 4-3,0.0024
-560692,2026-12-19,Leeds United,Fulham,,,,Marcador 4-4,0.0006
+560692,2026-12-19,Leeds United,Fulham,1.0,3.0,0.0,Gana local,0.4638
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Empate,0.2696
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Gana visita,0.2666
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Ambos marcan,0.4752
+560692,2026-12-19,Leeds United,Fulham,1.0,3.0,0.0,Local gana por más de 1.5,0.2239
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Visita gana por más de 1.5,0.0967
+560692,2026-12-19,Leeds United,Fulham,1.0,3.0,0.0,Local gana por más de 2.5,0.0847
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Visita gana por más de 2.5,0.0268
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Local gana por más de 3.5,0.026
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Visita gana por más de 3.5,0.006
+560692,2026-12-19,Leeds United,Fulham,1.0,3.0,0.0,Más de 1.5 goles,0.691
+560692,2026-12-19,Leeds United,Fulham,1.0,3.0,0.0,Más de 2.5 goles,0.4297
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Más de 3.5 goles,0.2208
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Más de 4.5 goles,0.0956
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Más de 5.5 goles,0.0355
+560692,2026-12-19,Leeds United,Fulham,1.0,3.0,0.0,Local más de 0.5 goles,0.7543
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Visita más de 0.5 goles,0.6299
+560692,2026-12-19,Leeds United,Fulham,1.0,3.0,0.0,Local más de 1.5 goles,0.4094
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Visita más de 1.5 goles,0.2621
+560692,2026-12-19,Leeds United,Fulham,1.0,3.0,0.0,Local más de 2.5 goles,0.1674
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Visita más de 2.5 goles,0.0792
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Local más de 3.5 goles,0.0541
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Visita más de 3.5 goles,0.0186
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 0-0,0.0909
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 0-1,0.0904
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 0-2,0.0449
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 0-3,0.0149
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 0-4,0.0037
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 1-0,0.1276
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 1-1,0.1269
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 1-2,0.0631
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 1-3,0.0209
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 1-4,0.0052
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 2-0,0.0896
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 2-1,0.089
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 2-2,0.0443
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 2-3,0.0147
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 2-4,0.0036
+560692,2026-12-19,Leeds United,Fulham,1.0,3.0,0.0,Marcador 3-0,0.0419
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 3-1,0.0417
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 3-2,0.0207
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 3-3,0.0069
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 3-4,0.0017
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 4-0,0.0147
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 4-1,0.0146
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 4-2,0.0073
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 4-3,0.0024
+560692,2026-12-19,Leeds United,Fulham,0.0,3.0,0.0,Marcador 4-4,0.0006
 560692,2026-12-19,Leeds United,Fulham,,,,Primer gol: local,0.5322
 560692,2026-12-19,Leeds United,Fulham,,,,Primer gol: visita,0.3769
 560692,2026-12-19,Leeds United,Fulham,,,,Primer gol: ninguno,0.0909
@@ -8465,54 +8465,54 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560692,2026-12-19,Leeds United,Fulham,,,,Más de 12.5 corners totales,0.2042
 560692,2026-12-19,Leeds United,Fulham,,,,Más de 13.5 corners totales,0.1413
 560692,2026-12-19,Leeds United,Fulham,,,,Más de 14.5 corners totales,0.0943
-560696,2026-12-19,Man City,Hull City,,,,Gana local,0.5653
-560696,2026-12-19,Man City,Hull City,,,,Empate,0.2341
-560696,2026-12-19,Man City,Hull City,,,,Gana visita,0.2006
-560696,2026-12-19,Man City,Hull City,,,,Ambos marcan,0.5054
-560696,2026-12-19,Man City,Hull City,,,,Local gana por más de 1.5,0.3184
-560696,2026-12-19,Man City,Hull City,,,,Visita gana por más de 1.5,0.068
-560696,2026-12-19,Man City,Hull City,,,,Local gana por más de 2.5,0.1441
-560696,2026-12-19,Man City,Hull City,,,,Visita gana por más de 2.5,0.0177
-560696,2026-12-19,Man City,Hull City,,,,Local gana por más de 3.5,0.0537
-560696,2026-12-19,Man City,Hull City,,,,Visita gana por más de 3.5,0.0037
-560696,2026-12-19,Man City,Hull City,,,,Más de 1.5 goles,0.7515
-560696,2026-12-19,Man City,Hull City,,,,Más de 2.5 goles,0.5065
-560696,2026-12-19,Man City,Hull City,,,,Más de 3.5 goles,0.2861
-560696,2026-12-19,Man City,Hull City,,,,Más de 4.5 goles,0.1372
-560696,2026-12-19,Man City,Hull City,,,,Más de 5.5 goles,0.0568
-560696,2026-12-19,Man City,Hull City,,,,Local más de 0.5 goles,0.8274
-560696,2026-12-19,Man City,Hull City,,,,Visita más de 0.5 goles,0.6108
-560696,2026-12-19,Man City,Hull City,,,,Local más de 1.5 goles,0.5243
-560696,2026-12-19,Man City,Hull City,,,,Visita más de 1.5 goles,0.2435
-560696,2026-12-19,Man City,Hull City,,,,Local más de 2.5 goles,0.2579
-560696,2026-12-19,Man City,Hull City,,,,Visita más de 2.5 goles,0.0702
-560696,2026-12-19,Man City,Hull City,,,,Local más de 3.5 goles,0.1019
-560696,2026-12-19,Man City,Hull City,,,,Visita más de 3.5 goles,0.0157
-560696,2026-12-19,Man City,Hull City,,,,Marcador 0-0,0.0672
-560696,2026-12-19,Man City,Hull City,,,,Marcador 0-1,0.0634
-560696,2026-12-19,Man City,Hull City,,,,Marcador 0-2,0.0299
-560696,2026-12-19,Man City,Hull City,,,,Marcador 0-3,0.0094
-560696,2026-12-19,Man City,Hull City,,,,Marcador 0-4,0.0022
-560696,2026-12-19,Man City,Hull City,,,,Marcador 1-0,0.118
-560696,2026-12-19,Man City,Hull City,,,,Marcador 1-1,0.1114
-560696,2026-12-19,Man City,Hull City,,,,Marcador 1-2,0.0525
-560696,2026-12-19,Man City,Hull City,,,,Marcador 1-3,0.0165
-560696,2026-12-19,Man City,Hull City,,,,Marcador 1-4,0.0039
-560696,2026-12-19,Man City,Hull City,,,,Marcador 2-0,0.1037
-560696,2026-12-19,Man City,Hull City,,,,Marcador 2-1,0.0978
-560696,2026-12-19,Man City,Hull City,,,,Marcador 2-2,0.0462
-560696,2026-12-19,Man City,Hull City,,,,Marcador 2-3,0.0145
-560696,2026-12-19,Man City,Hull City,,,,Marcador 2-4,0.0034
-560696,2026-12-19,Man City,Hull City,,,,Marcador 3-0,0.0607
-560696,2026-12-19,Man City,Hull City,,,,Marcador 3-1,0.0573
-560696,2026-12-19,Man City,Hull City,,,,Marcador 3-2,0.027
-560696,2026-12-19,Man City,Hull City,,,,Marcador 3-3,0.0085
-560696,2026-12-19,Man City,Hull City,,,,Marcador 3-4,0.002
-560696,2026-12-19,Man City,Hull City,,,,Marcador 4-0,0.0267
-560696,2026-12-19,Man City,Hull City,,,,Marcador 4-1,0.0252
-560696,2026-12-19,Man City,Hull City,,,,Marcador 4-2,0.0119
-560696,2026-12-19,Man City,Hull City,,,,Marcador 4-3,0.0037
-560696,2026-12-19,Man City,Hull City,,,,Marcador 4-4,0.0009
+560696,2026-12-19,Man City,Hull City,1.0,2.0,1.0,Gana local,0.5653
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Empate,0.2341
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Gana visita,0.2006
+560696,2026-12-19,Man City,Hull City,1.0,2.0,1.0,Ambos marcan,0.5054
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Local gana por más de 1.5,0.3184
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Visita gana por más de 1.5,0.068
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Local gana por más de 2.5,0.1441
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Visita gana por más de 2.5,0.0177
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Local gana por más de 3.5,0.0537
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Visita gana por más de 3.5,0.0037
+560696,2026-12-19,Man City,Hull City,1.0,2.0,1.0,Más de 1.5 goles,0.7515
+560696,2026-12-19,Man City,Hull City,1.0,2.0,1.0,Más de 2.5 goles,0.5065
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Más de 3.5 goles,0.2861
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Más de 4.5 goles,0.1372
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Más de 5.5 goles,0.0568
+560696,2026-12-19,Man City,Hull City,1.0,2.0,1.0,Local más de 0.5 goles,0.8274
+560696,2026-12-19,Man City,Hull City,1.0,2.0,1.0,Visita más de 0.5 goles,0.6108
+560696,2026-12-19,Man City,Hull City,1.0,2.0,1.0,Local más de 1.5 goles,0.5243
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Visita más de 1.5 goles,0.2435
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Local más de 2.5 goles,0.2579
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Visita más de 2.5 goles,0.0702
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Local más de 3.5 goles,0.1019
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Visita más de 3.5 goles,0.0157
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 0-0,0.0672
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 0-1,0.0634
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 0-2,0.0299
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 0-3,0.0094
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 0-4,0.0022
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 1-0,0.118
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 1-1,0.1114
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 1-2,0.0525
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 1-3,0.0165
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 1-4,0.0039
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 2-0,0.1037
+560696,2026-12-19,Man City,Hull City,1.0,2.0,1.0,Marcador 2-1,0.0978
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 2-2,0.0462
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 2-3,0.0145
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 2-4,0.0034
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 3-0,0.0607
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 3-1,0.0573
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 3-2,0.027
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 3-3,0.0085
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 3-4,0.002
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 4-0,0.0267
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 4-1,0.0252
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 4-2,0.0119
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 4-3,0.0037
+560696,2026-12-19,Man City,Hull City,0.0,2.0,1.0,Marcador 4-4,0.0009
 560696,2026-12-19,Man City,Hull City,,,,Primer gol: local,0.6069
 560696,2026-12-19,Man City,Hull City,,,,Primer gol: visita,0.3259
 560696,2026-12-19,Man City,Hull City,,,,Primer gol: ninguno,0.0672
@@ -8548,54 +8548,54 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560696,2026-12-19,Man City,Hull City,,,,Más de 12.5 corners totales,0.3431
 560696,2026-12-19,Man City,Hull City,,,,Más de 13.5 corners totales,0.2612
 560696,2026-12-19,Man City,Hull City,,,,Más de 14.5 corners totales,0.1928
-560698,2026-12-19,Bournemouth,Coventry City,,,,Gana local,0.6139
-560698,2026-12-19,Bournemouth,Coventry City,,,,Empate,0.203
-560698,2026-12-19,Bournemouth,Coventry City,,,,Gana visita,0.1831
-560698,2026-12-19,Bournemouth,Coventry City,,,,Ambos marcan,0.5781
-560698,2026-12-19,Bournemouth,Coventry City,,,,Local gana por más de 1.5,0.3822
-560698,2026-12-19,Bournemouth,Coventry City,,,,Visita gana por más de 1.5,0.0661
-560698,2026-12-19,Bournemouth,Coventry City,,,,Local gana por más de 2.5,0.1967
-560698,2026-12-19,Bournemouth,Coventry City,,,,Visita gana por más de 2.5,0.0187
-560698,2026-12-19,Bournemouth,Coventry City,,,,Local gana por más de 3.5,0.0847
-560698,2026-12-19,Bournemouth,Coventry City,,,,Visita gana por más de 3.5,0.0043
-560698,2026-12-19,Bournemouth,Coventry City,,,,Más de 1.5 goles,0.8274
-560698,2026-12-19,Bournemouth,Coventry City,,,,Más de 2.5 goles,0.6179
-560698,2026-12-19,Bournemouth,Coventry City,,,,Más de 3.5 goles,0.3951
-560698,2026-12-19,Bournemouth,Coventry City,,,,Más de 4.5 goles,0.2175
-560698,2026-12-19,Bournemouth,Coventry City,,,,Más de 5.5 goles,0.1042
-560698,2026-12-19,Bournemouth,Coventry City,,,,Local más de 0.5 goles,0.8799
-560698,2026-12-19,Bournemouth,Coventry City,,,,Visita más de 0.5 goles,0.6571
-560698,2026-12-19,Bournemouth,Coventry City,,,,Local más de 1.5 goles,0.6253
-560698,2026-12-19,Bournemouth,Coventry City,,,,Visita más de 1.5 goles,0.2901
-560698,2026-12-19,Bournemouth,Coventry City,,,,Local más de 2.5 goles,0.3555
-560698,2026-12-19,Bournemouth,Coventry City,,,,Visita más de 2.5 goles,0.0937
-560698,2026-12-19,Bournemouth,Coventry City,,,,Local más de 3.5 goles,0.165
-560698,2026-12-19,Bournemouth,Coventry City,,,,Visita más de 3.5 goles,0.0236
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 0-0,0.0412
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 0-1,0.0441
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 0-2,0.0236
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 0-3,0.0084
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 0-4,0.0023
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 1-0,0.0873
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 1-1,0.0934
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 1-2,0.05
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 1-3,0.0178
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 1-4,0.0048
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 2-0,0.0925
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 2-1,0.099
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 2-2,0.053
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 2-3,0.0189
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 2-4,0.0051
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 3-0,0.0653
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 3-1,0.0699
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 3-2,0.0374
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 3-3,0.0134
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 3-4,0.0036
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 4-0,0.0346
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 4-1,0.037
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 4-2,0.0198
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 4-3,0.0071
-560698,2026-12-19,Bournemouth,Coventry City,,,,Marcador 4-4,0.0019
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Gana local,0.6139
+560698,2026-12-19,Bournemouth,Coventry City,1.0,1.0,1.0,Empate,0.203
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Gana visita,0.1831
+560698,2026-12-19,Bournemouth,Coventry City,1.0,1.0,1.0,Ambos marcan,0.5781
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Local gana por más de 1.5,0.3822
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Visita gana por más de 1.5,0.0661
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Local gana por más de 2.5,0.1967
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Visita gana por más de 2.5,0.0187
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Local gana por más de 3.5,0.0847
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Visita gana por más de 3.5,0.0043
+560698,2026-12-19,Bournemouth,Coventry City,1.0,1.0,1.0,Más de 1.5 goles,0.8274
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Más de 2.5 goles,0.6179
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Más de 3.5 goles,0.3951
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Más de 4.5 goles,0.2175
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Más de 5.5 goles,0.1042
+560698,2026-12-19,Bournemouth,Coventry City,1.0,1.0,1.0,Local más de 0.5 goles,0.8799
+560698,2026-12-19,Bournemouth,Coventry City,1.0,1.0,1.0,Visita más de 0.5 goles,0.6571
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Local más de 1.5 goles,0.6253
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Visita más de 1.5 goles,0.2901
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Local más de 2.5 goles,0.3555
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Visita más de 2.5 goles,0.0937
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Local más de 3.5 goles,0.165
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Visita más de 3.5 goles,0.0236
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 0-0,0.0412
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 0-1,0.0441
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 0-2,0.0236
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 0-3,0.0084
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 0-4,0.0023
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 1-0,0.0873
+560698,2026-12-19,Bournemouth,Coventry City,1.0,1.0,1.0,Marcador 1-1,0.0934
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 1-2,0.05
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 1-3,0.0178
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 1-4,0.0048
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 2-0,0.0925
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 2-1,0.099
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 2-2,0.053
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 2-3,0.0189
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 2-4,0.0051
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 3-0,0.0653
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 3-1,0.0699
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 3-2,0.0374
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 3-3,0.0134
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 3-4,0.0036
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 4-0,0.0346
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 4-1,0.037
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 4-2,0.0198
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 4-3,0.0071
+560698,2026-12-19,Bournemouth,Coventry City,0.0,1.0,1.0,Marcador 4-4,0.0019
 560698,2026-12-19,Bournemouth,Coventry City,,,,Primer gol: local,0.6371
 560698,2026-12-19,Bournemouth,Coventry City,,,,Primer gol: visita,0.3217
 560698,2026-12-19,Bournemouth,Coventry City,,,,Primer gol: ninguno,0.0412
@@ -9129,3 +9129,501 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 12.5 corners totales,0.2749
 560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 13.5 corners totales,0.2001
 560701,2026-12-21,Chelsea,Aston Villa,,,,Más de 14.5 corners totales,0.1408
+560702,2026-12-26,Aston Villa,Leeds United,,,,Gana local,0.4713
+560702,2026-12-26,Aston Villa,Leeds United,,,,Empate,0.2496
+560702,2026-12-26,Aston Villa,Leeds United,,,,Gana visita,0.2791
+560702,2026-12-26,Aston Villa,Leeds United,,,,Ambos marcan,0.5444
+560702,2026-12-26,Aston Villa,Leeds United,,,,Local gana por más de 1.5,0.2422
+560702,2026-12-26,Aston Villa,Leeds United,,,,Visita gana por más de 1.5,0.1113
+560702,2026-12-26,Aston Villa,Leeds United,,,,Local gana por más de 2.5,0.0994
+560702,2026-12-26,Aston Villa,Leeds United,,,,Visita gana por más de 2.5,0.0347
+560702,2026-12-26,Aston Villa,Leeds United,,,,Local gana por más de 3.5,0.0334
+560702,2026-12-26,Aston Villa,Leeds United,,,,Visita gana por más de 3.5,0.0087
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 1.5 goles,0.758
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 2.5 goles,0.5154
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 3.5 goles,0.2941
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 4.5 goles,0.1426
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 5.5 goles,0.0597
+560702,2026-12-26,Aston Villa,Leeds United,,,,Local más de 0.5 goles,0.794
+560702,2026-12-26,Aston Villa,Leeds United,,,,Visita más de 0.5 goles,0.6856
+560702,2026-12-26,Aston Villa,Leeds United,,,,Local más de 1.5 goles,0.4685
+560702,2026-12-26,Aston Villa,Leeds United,,,,Visita más de 1.5 goles,0.3218
+560702,2026-12-26,Aston Villa,Leeds United,,,,Local más de 2.5 goles,0.2115
+560702,2026-12-26,Aston Villa,Leeds United,,,,Visita más de 2.5 goles,0.1113
+560702,2026-12-26,Aston Villa,Leeds United,,,,Local más de 3.5 goles,0.0761
+560702,2026-12-26,Aston Villa,Leeds United,,,,Visita más de 3.5 goles,0.0302
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 0-0,0.0648
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 0-1,0.0749
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 0-2,0.0434
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 0-3,0.0167
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 0-4,0.0048
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 1-0,0.1023
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 1-1,0.1184
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 1-2,0.0685
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 1-3,0.0264
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 1-4,0.0076
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 2-0,0.0808
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 2-1,0.0935
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 2-2,0.0541
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 2-3,0.0209
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 2-4,0.006
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 3-0,0.0426
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 3-1,0.0493
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 3-2,0.0285
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 3-3,0.011
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 3-4,0.0032
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 4-0,0.0168
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 4-1,0.0195
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 4-2,0.0113
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 4-3,0.0043
+560702,2026-12-26,Aston Villa,Leeds United,,,,Marcador 4-4,0.0013
+560702,2026-12-26,Aston Villa,Leeds United,,,,Primer gol: local,0.5399
+560702,2026-12-26,Aston Villa,Leeds United,,,,Primer gol: visita,0.3954
+560702,2026-12-26,Aston Villa,Leeds United,,,,Primer gol: ninguno,0.0648
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 1+,0.9908
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 1+,0.9711
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 2+,0.9535
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 2+,0.8793
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 3+,0.8729
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 3+,0.7241
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 4+,0.7501
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 4+,0.5392
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 5+,0.6018
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 5+,0.3647
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 6+,0.451
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 6+,0.2259
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 7+,0.3169
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 7+,0.1295
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 8+,0.2098
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 8+,0.0692
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 9+,0.1315
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 9+,0.0348
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 10+,0.0784
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 10+,0.0166
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 11+,0.0448
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 11+,0.0075
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners local: 12+,0.0245
+560702,2026-12-26,Aston Villa,Leeds United,,,,Corners visita: 12+,0.0033
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 7.5 corners totales,0.6893
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 8.5 corners totales,0.5753
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 9.5 corners totales,0.4601
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 10.5 corners totales,0.3527
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 11.5 corners totales,0.2595
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 12.5 corners totales,0.1835
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 13.5 corners totales,0.1249
+560702,2026-12-26,Aston Villa,Leeds United,,,,Más de 14.5 corners totales,0.082
+560705,2026-12-26,Everton,Sunderland,,,,Gana local,0.4612
+560705,2026-12-26,Everton,Sunderland,,,,Empate,0.2807
+560705,2026-12-26,Everton,Sunderland,,,,Gana visita,0.2581
+560705,2026-12-26,Everton,Sunderland,,,,Ambos marcan,0.4391
+560705,2026-12-26,Everton,Sunderland,,,,Local gana por más de 1.5,0.2154
+560705,2026-12-26,Everton,Sunderland,,,,Visita gana por más de 1.5,0.0884
+560705,2026-12-26,Everton,Sunderland,,,,Local gana por más de 2.5,0.0781
+560705,2026-12-26,Everton,Sunderland,,,,Visita gana por más de 2.5,0.0229
+560705,2026-12-26,Everton,Sunderland,,,,Local gana por más de 3.5,0.0228
+560705,2026-12-26,Everton,Sunderland,,,,Visita gana por más de 3.5,0.0047
+560705,2026-12-26,Everton,Sunderland,,,,Más de 1.5 goles,0.6539
+560705,2026-12-26,Everton,Sunderland,,,,Más de 2.5 goles,0.3867
+560705,2026-12-26,Everton,Sunderland,,,,Más de 3.5 goles,0.1876
+560705,2026-12-26,Everton,Sunderland,,,,Más de 4.5 goles,0.0764
+560705,2026-12-26,Everton,Sunderland,,,,Más de 5.5 goles,0.0266
+560705,2026-12-26,Everton,Sunderland,,,,Local más de 0.5 goles,0.7335
+560705,2026-12-26,Everton,Sunderland,,,,Visita más de 0.5 goles,0.5987
+560705,2026-12-26,Everton,Sunderland,,,,Local más de 1.5 goles,0.3811
+560705,2026-12-26,Everton,Sunderland,,,,Visita más de 1.5 goles,0.2323
+560705,2026-12-26,Everton,Sunderland,,,,Local más de 2.5 goles,0.1481
+560705,2026-12-26,Everton,Sunderland,,,,Visita más de 2.5 goles,0.065
+560705,2026-12-26,Everton,Sunderland,,,,Local más de 3.5 goles,0.0454
+560705,2026-12-26,Everton,Sunderland,,,,Visita más de 3.5 goles,0.0141
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 0-0,0.107
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 0-1,0.0977
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 0-2,0.0446
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 0-3,0.0136
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 0-4,0.0031
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 1-0,0.1414
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 1-1,0.1291
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 1-2,0.0589
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 1-3,0.0179
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 1-4,0.0041
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 2-0,0.0935
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 2-1,0.0854
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 2-2,0.039
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 2-3,0.0119
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 2-4,0.0027
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 3-0,0.0412
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 3-1,0.0376
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 3-2,0.0172
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 3-3,0.0052
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 3-4,0.0012
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 4-0,0.0136
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 4-1,0.0124
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 4-2,0.0057
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 4-3,0.0017
+560705,2026-12-26,Everton,Sunderland,,,,Marcador 4-4,0.0004
+560705,2026-12-26,Everton,Sunderland,,,,Primer gol: local,0.5283
+560705,2026-12-26,Everton,Sunderland,,,,Primer gol: visita,0.3647
+560705,2026-12-26,Everton,Sunderland,,,,Primer gol: ninguno,0.107
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 1+,0.9894
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 1+,0.9601
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 2+,0.9477
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 2+,0.8438
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 3+,0.8597
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 3+,0.6634
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 4+,0.729
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 4+,0.466
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 5+,0.5754
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 5+,0.295
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 6+,0.4232
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 6+,0.1701
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 7+,0.2913
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 7+,0.0904
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 8+,0.1887
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 8+,0.0448
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 9+,0.1156
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 9+,0.0208
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 10+,0.0674
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 10+,0.0091
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 11+,0.0375
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 11+,0.0038
+560705,2026-12-26,Everton,Sunderland,,,,Corners local: 12+,0.0201
+560705,2026-12-26,Everton,Sunderland,,,,Corners visita: 12+,0.0015
+560705,2026-12-26,Everton,Sunderland,,,,Más de 7.5 corners totales,0.6288
+560705,2026-12-26,Everton,Sunderland,,,,Más de 8.5 corners totales,0.5084
+560705,2026-12-26,Everton,Sunderland,,,,Más de 9.5 corners totales,0.3926
+560705,2026-12-26,Everton,Sunderland,,,,Más de 10.5 corners totales,0.29
+560705,2026-12-26,Everton,Sunderland,,,,Más de 11.5 corners totales,0.2051
+560705,2026-12-26,Everton,Sunderland,,,,Más de 12.5 corners totales,0.1392
+560705,2026-12-26,Everton,Sunderland,,,,Más de 13.5 corners totales,0.0909
+560705,2026-12-26,Everton,Sunderland,,,,Más de 14.5 corners totales,0.0572
+560708,2026-12-26,Fulham,Brighton Hove,,,,Gana local,0.2941
+560708,2026-12-26,Fulham,Brighton Hove,,,,Empate,0.2758
+560708,2026-12-26,Fulham,Brighton Hove,,,,Gana visita,0.4301
+560708,2026-12-26,Fulham,Brighton Hove,,,,Ambos marcan,0.4742
+560708,2026-12-26,Fulham,Brighton Hove,,,,Local gana por más de 1.5,0.1111
+560708,2026-12-26,Fulham,Brighton Hove,,,,Visita gana por más de 1.5,0.198
+560708,2026-12-26,Fulham,Brighton Hove,,,,Local gana por más de 2.5,0.0322
+560708,2026-12-26,Fulham,Brighton Hove,,,,Visita gana por más de 2.5,0.0711
+560708,2026-12-26,Fulham,Brighton Hove,,,,Local gana por más de 3.5,0.0075
+560708,2026-12-26,Fulham,Brighton Hove,,,,Visita gana por más de 3.5,0.0206
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 1.5 goles,0.6831
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 2.5 goles,0.4202
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 3.5 goles,0.2133
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 4.5 goles,0.0911
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 5.5 goles,0.0334
+560708,2026-12-26,Fulham,Brighton Hove,,,,Local más de 0.5 goles,0.6469
+560708,2026-12-26,Fulham,Brighton Hove,,,,Visita más de 0.5 goles,0.733
+560708,2026-12-26,Fulham,Brighton Hove,,,,Local más de 1.5 goles,0.2794
+560708,2026-12-26,Fulham,Brighton Hove,,,,Visita más de 1.5 goles,0.3804
+560708,2026-12-26,Fulham,Brighton Hove,,,,Local más de 2.5 goles,0.088
+560708,2026-12-26,Fulham,Brighton Hove,,,,Visita más de 2.5 goles,0.1476
+560708,2026-12-26,Fulham,Brighton Hove,,,,Local más de 3.5 goles,0.0216
+560708,2026-12-26,Fulham,Brighton Hove,,,,Visita más de 3.5 goles,0.0452
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 0-0,0.0943
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 0-1,0.1245
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 0-2,0.0822
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 0-3,0.0362
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 0-4,0.0119
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 1-0,0.0981
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 1-1,0.1296
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 1-2,0.0856
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 1-3,0.0377
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 1-4,0.0124
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 2-0,0.0511
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 2-1,0.0675
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 2-2,0.0445
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 2-3,0.0196
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 2-4,0.0065
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 3-0,0.0177
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 3-1,0.0234
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 3-2,0.0155
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 3-3,0.0068
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 3-4,0.0022
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 4-0,0.0046
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 4-1,0.0061
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 4-2,0.004
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 4-3,0.0018
+560708,2026-12-26,Fulham,Brighton Hove,,,,Marcador 4-4,0.0006
+560708,2026-12-26,Fulham,Brighton Hove,,,,Primer gol: local,0.3993
+560708,2026-12-26,Fulham,Brighton Hove,,,,Primer gol: visita,0.5064
+560708,2026-12-26,Fulham,Brighton Hove,,,,Primer gol: ninguno,0.0943
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 1+,0.9899
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 1+,0.9839
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 2+,0.9496
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 2+,0.9251
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 3+,0.864
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 3+,0.8117
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 4+,0.7358
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 4+,0.657
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 5+,0.5837
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 5+,0.4899
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 6+,0.4319
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 6+,0.338
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 7+,0.2993
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 7+,0.2171
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 8+,0.1952
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 8+,0.1307
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 9+,0.1205
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 9+,0.0743
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 10+,0.0707
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 10+,0.0401
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 11+,0.0397
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 11+,0.0206
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners local: 12+,0.0214
+560708,2026-12-26,Fulham,Brighton Hove,,,,Corners visita: 12+,0.0102
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 7.5 corners totales,0.7452
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 8.5 corners totales,0.6401
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 9.5 corners totales,0.5286
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 10.5 corners totales,0.4195
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 11.5 corners totales,0.3201
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 12.5 corners totales,0.2351
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 13.5 corners totales,0.1664
+560708,2026-12-26,Fulham,Brighton Hove,,,,Más de 14.5 corners totales,0.1138
+560709,2026-12-26,Tottenham,Bournemouth,,,,Gana local,0.392
+560709,2026-12-26,Tottenham,Bournemouth,,,,Empate,0.2595
+560709,2026-12-26,Tottenham,Bournemouth,,,,Gana visita,0.3485
+560709,2026-12-26,Tottenham,Bournemouth,,,,Ambos marcan,0.5425
+560709,2026-12-26,Tottenham,Bournemouth,,,,Local gana por más de 1.5,0.1817
+560709,2026-12-26,Tottenham,Bournemouth,,,,Visita gana por más de 1.5,0.1526
+560709,2026-12-26,Tottenham,Bournemouth,,,,Local gana por más de 2.5,0.0665
+560709,2026-12-26,Tottenham,Bournemouth,,,,Visita gana por más de 2.5,0.0525
+560709,2026-12-26,Tottenham,Bournemouth,,,,Local gana por más de 3.5,0.0198
+560709,2026-12-26,Tottenham,Bournemouth,,,,Visita gana por más de 3.5,0.0147
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 1.5 goles,0.746
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 2.5 goles,0.4992
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 3.5 goles,0.2795
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 4.5 goles,0.1328
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 5.5 goles,0.0544
+560709,2026-12-26,Tottenham,Bournemouth,,,,Local más de 0.5 goles,0.749
+560709,2026-12-26,Tottenham,Bournemouth,,,,Visita más de 0.5 goles,0.7243
+560709,2026-12-26,Tottenham,Bournemouth,,,,Local más de 1.5 goles,0.402
+560709,2026-12-26,Tottenham,Bournemouth,,,,Visita más de 1.5 goles,0.3691
+560709,2026-12-26,Tottenham,Bournemouth,,,,Local más de 2.5 goles,0.1622
+560709,2026-12-26,Tottenham,Bournemouth,,,,Visita más de 2.5 goles,0.1402
+560709,2026-12-26,Tottenham,Bournemouth,,,,Local más de 3.5 goles,0.0517
+560709,2026-12-26,Tottenham,Bournemouth,,,,Visita más de 3.5 goles,0.0419
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 0-0,0.0692
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 0-1,0.0892
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 0-2,0.0574
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 0-3,0.0247
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 0-4,0.0079
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 1-0,0.0957
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 1-1,0.1232
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 1-2,0.0794
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 1-3,0.0341
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 1-4,0.011
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 2-0,0.0661
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 2-1,0.0852
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 2-2,0.0549
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 2-3,0.0236
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 2-4,0.0076
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 3-0,0.0305
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 3-1,0.0392
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 3-2,0.0253
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 3-3,0.0109
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 3-4,0.0035
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 4-0,0.0105
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 4-1,0.0136
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 4-2,0.0087
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 4-3,0.0038
+560709,2026-12-26,Tottenham,Bournemouth,,,,Marcador 4-4,0.0012
+560709,2026-12-26,Tottenham,Bournemouth,,,,Primer gol: local,0.4818
+560709,2026-12-26,Tottenham,Bournemouth,,,,Primer gol: visita,0.449
+560709,2026-12-26,Tottenham,Bournemouth,,,,Primer gol: ninguno,0.0692
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 1+,0.9951
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 1+,0.9805
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 2+,0.973
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 2+,0.9123
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 3+,0.9198
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 3+,0.7859
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 4+,0.8296
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 4+,0.6206
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 5+,0.7082
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 5+,0.4494
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 6+,0.5709
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 6+,0.3001
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 7+,0.4349
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 7+,0.1862
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 8+,0.314
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 8+,0.1081
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 9+,0.2156
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 9+,0.0592
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 10+,0.1413
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 10+,0.0307
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 11+,0.0888
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 11+,0.0152
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners local: 12+,0.0537
+560709,2026-12-26,Tottenham,Bournemouth,,,,Corners visita: 12+,0.0072
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 7.5 corners totales,0.801
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 8.5 corners totales,0.7087
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 9.5 corners totales,0.6055
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 10.5 corners totales,0.499
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 11.5 corners totales,0.3966
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 12.5 corners totales,0.3042
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 13.5 corners totales,0.2254
+560709,2026-12-26,Tottenham,Bournemouth,,,,Más de 14.5 corners totales,0.1616
+560711,2026-12-26,Ipswich Town,Brentford,,,,Gana local,0.2681
+560711,2026-12-26,Ipswich Town,Brentford,,,,Empate,0.2271
+560711,2026-12-26,Ipswich Town,Brentford,,,,Gana visita,0.5049
+560711,2026-12-26,Ipswich Town,Brentford,,,,Ambos marcan,0.6122
+560711,2026-12-26,Ipswich Town,Brentford,,,,Local gana por más de 1.5,0.1129
+560711,2026-12-26,Ipswich Town,Brentford,,,,Visita gana por más de 1.5,0.283
+560711,2026-12-26,Ipswich Town,Brentford,,,,Local gana por más de 2.5,0.0379
+560711,2026-12-26,Ipswich Town,Brentford,,,,Visita gana por más de 2.5,0.1296
+560711,2026-12-26,Ipswich Town,Brentford,,,,Local gana por más de 3.5,0.0104
+560711,2026-12-26,Ipswich Town,Brentford,,,,Visita gana por más de 3.5,0.0494
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 1.5 goles,0.8218
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 2.5 goles,0.6089
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 3.5 goles,0.3857
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 4.5 goles,0.21
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 5.5 goles,0.0995
+560711,2026-12-26,Ipswich Town,Brentford,,,,Local más de 0.5 goles,0.7262
+560711,2026-12-26,Ipswich Town,Brentford,,,,Visita más de 0.5 goles,0.843
+560711,2026-12-26,Ipswich Town,Brentford,,,,Local más de 1.5 goles,0.3715
+560711,2026-12-26,Ipswich Town,Brentford,,,,Visita más de 1.5 goles,0.5524
+560711,2026-12-26,Ipswich Town,Brentford,,,,Local más de 2.5 goles,0.1418
+560711,2026-12-26,Ipswich Town,Brentford,,,,Visita más de 2.5 goles,0.2833
+560711,2026-12-26,Ipswich Town,Brentford,,,,Local más de 3.5 goles,0.0426
+560711,2026-12-26,Ipswich Town,Brentford,,,,Visita más de 3.5 goles,0.1172
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 0-0,0.043
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 0-1,0.0796
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 0-2,0.0737
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 0-3,0.0455
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 0-4,0.0211
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 1-0,0.0557
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 1-1,0.1031
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 1-2,0.0954
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 1-3,0.0589
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 1-4,0.0273
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 2-0,0.0361
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 2-1,0.0668
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 2-2,0.0618
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 2-3,0.0382
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 2-4,0.0177
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 3-0,0.0156
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 3-1,0.0288
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 3-2,0.0267
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 3-3,0.0165
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 3-4,0.0076
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 4-0,0.005
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 4-1,0.0093
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 4-2,0.0086
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 4-3,0.0053
+560711,2026-12-26,Ipswich Town,Brentford,,,,Marcador 4-4,0.0025
+560711,2026-12-26,Ipswich Town,Brentford,,,,Primer gol: local,0.3939
+560711,2026-12-26,Ipswich Town,Brentford,,,,Primer gol: visita,0.5631
+560711,2026-12-26,Ipswich Town,Brentford,,,,Primer gol: ninguno,0.043
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 1+,0.9804
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 1+,0.9787
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 2+,0.9119
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 2+,0.906
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 3+,0.7852
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 3+,0.7737
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 4+,0.6196
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 4+,0.6039
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 5+,0.4483
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 5+,0.4314
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 6+,0.2991
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 6+,0.2837
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 7+,0.1854
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 7+,0.1732
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 8+,0.1075
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 8+,0.0989
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 9+,0.0588
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 9+,0.0532
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 10+,0.0305
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 10+,0.0271
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 11+,0.0151
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 11+,0.0132
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners local: 12+,0.0071
+560711,2026-12-26,Ipswich Town,Brentford,,,,Corners visita: 12+,0.0061
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 7.5 corners totales,0.6268
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 8.5 corners totales,0.5057
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 9.5 corners totales,0.3896
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 10.5 corners totales,0.2868
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 11.5 corners totales,0.2021
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 12.5 corners totales,0.1366
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 13.5 corners totales,0.0887
+560711,2026-12-26,Ipswich Town,Brentford,,,,Más de 14.5 corners totales,0.0555
+560710,2026-12-26,Hull City,Liverpool,,,,Gana local,0.4433
+560710,2026-12-26,Hull City,Liverpool,,,,Empate,0.2634
+560710,2026-12-26,Hull City,Liverpool,,,,Gana visita,0.2933
+560710,2026-12-26,Hull City,Liverpool,,,,Ambos marcan,0.5103
+560710,2026-12-26,Hull City,Liverpool,,,,Local gana por más de 1.5,0.2141
+560710,2026-12-26,Hull City,Liverpool,,,,Visita gana por más de 1.5,0.1151
+560710,2026-12-26,Hull City,Liverpool,,,,Local gana por más de 2.5,0.0815
+560710,2026-12-26,Hull City,Liverpool,,,,Visita gana por más de 2.5,0.035
+560710,2026-12-26,Hull City,Liverpool,,,,Local gana por más de 3.5,0.0252
+560710,2026-12-26,Hull City,Liverpool,,,,Visita gana por más de 3.5,0.0086
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 1.5 goles,0.7211
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 2.5 goles,0.4667
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 3.5 goles,0.2513
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 4.5 goles,0.1144
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 5.5 goles,0.0448
+560710,2026-12-26,Hull City,Liverpool,,,,Local más de 0.5 goles,0.7607
+560710,2026-12-26,Hull City,Liverpool,,,,Visita más de 0.5 goles,0.6709
+560710,2026-12-26,Hull City,Liverpool,,,,Local más de 1.5 goles,0.4184
+560710,2026-12-26,Hull City,Liverpool,,,,Visita más de 1.5 goles,0.3052
+560710,2026-12-26,Hull City,Liverpool,,,,Local más de 2.5 goles,0.1738
+560710,2026-12-26,Hull City,Liverpool,,,,Visita más de 2.5 goles,0.1019
+560710,2026-12-26,Hull City,Liverpool,,,,Local más de 3.5 goles,0.0572
+560710,2026-12-26,Hull City,Liverpool,,,,Visita más de 3.5 goles,0.0266
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 0-0,0.0788
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 0-1,0.0875
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 0-2,0.0486
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 0-3,0.018
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 0-4,0.005
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 1-0,0.1126
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 1-1,0.1252
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 1-2,0.0696
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 1-3,0.0258
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 1-4,0.0072
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 2-0,0.0805
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 2-1,0.0895
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 2-2,0.0497
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 2-3,0.0184
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 2-4,0.0051
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 3-0,0.0384
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 3-1,0.0427
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 3-2,0.0237
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 3-3,0.0088
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 3-4,0.0024
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 4-0,0.0137
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 4-1,0.0152
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 4-2,0.0085
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 4-3,0.0031
+560710,2026-12-26,Hull City,Liverpool,,,,Marcador 4-4,0.0009
+560710,2026-12-26,Hull City,Liverpool,,,,Primer gol: local,0.5183
+560710,2026-12-26,Hull City,Liverpool,,,,Primer gol: visita,0.4029
+560710,2026-12-26,Hull City,Liverpool,,,,Primer gol: ninguno,0.0788
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 1+,0.9778
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 1+,0.9967
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 2+,0.9025
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 2+,0.9806
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 3+,0.767
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 3+,0.9397
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 4+,0.5949
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 4+,0.8662
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 5+,0.4218
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 5+,0.7616
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 6+,0.2752
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 6+,0.6362
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 7+,0.1665
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 7+,0.5046
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 8+,0.0942
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 8+,0.3806
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 9+,0.0502
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 9+,0.2739
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 10+,0.0254
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 10+,0.1885
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 11+,0.0122
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 11+,0.1246
+560710,2026-12-26,Hull City,Liverpool,,,,Corners local: 12+,0.0056
+560710,2026-12-26,Hull City,Liverpool,,,,Corners visita: 12+,0.0793
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 7.5 corners totales,0.8243
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 8.5 corners totales,0.7385
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 9.5 corners totales,0.6403
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 10.5 corners totales,0.5366
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 11.5 corners totales,0.4344
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 12.5 corners totales,0.3399
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 13.5 corners totales,0.2572
+560710,2026-12-26,Hull City,Liverpool,,,,Más de 14.5 corners totales,0.1884
