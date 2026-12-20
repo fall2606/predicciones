@@ -1,7 +1,6 @@
 event_ticker,series_ticker,title,start_time,motivo
 KXCOACHOUTMLBDATE-27NYY,KXCOACHOUTMLBDATE,Aaron Boone: Out by Date,,mercado_no_partido/futuro_premio_o_prop
 KXMLB-27,KXMLB,2027 Pro Baseball Champion,,mercado_no_partido/futuro_premio_o_prop
-KXMLBBGAME-26DEC200315FUTSGP,KXMLBBGAME,FUT Esports vs. Saigon Phantom,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
 KXMLBCAREERHITS-JALTUVE27,KXMLBCAREERHITS,Jose Altuve Career Regular Season Hits,,evento_no_identificado/otro
 KXMLBCAREERHRS-AJUDGE99,KXMLBCAREERHRS,Aaron Judge Career Regular Season Home Runs,,evento_no_identificado/otro
 KXMLBCAREERHRS-SOHTANI17,KXMLBCAREERHRS,Shohei Ohtani Career Regular Season Home Runs,,evento_no_identificado/otro
