@@ -8963,54 +8963,54 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560697,2026-12-20,Sunderland,Crystal Palace,,,,Más de 12.5 corners totales,0.1252
 560697,2026-12-20,Sunderland,Crystal Palace,,,,Más de 13.5 corners totales,0.0803
 560697,2026-12-20,Sunderland,Crystal Palace,,,,Más de 14.5 corners totales,0.0496
-560699,2026-12-20,Arsenal,Man United,,,,Gana local,0.6778
-560699,2026-12-20,Arsenal,Man United,,,,Empate,0.1894
-560699,2026-12-20,Arsenal,Man United,,,,Gana visita,0.1329
-560699,2026-12-20,Arsenal,Man United,,,,Ambos marcan,0.5047
-560699,2026-12-20,Arsenal,Man United,,,,Local gana por más de 1.5,0.439
-560699,2026-12-20,Arsenal,Man United,,,,Visita gana por más de 1.5,0.0402
-560699,2026-12-20,Arsenal,Man United,,,,Local gana por más de 2.5,0.2344
-560699,2026-12-20,Arsenal,Man United,,,,Visita gana por más de 2.5,0.0093
-560699,2026-12-20,Arsenal,Man United,,,,Local gana por más de 3.5,0.1045
-560699,2026-12-20,Arsenal,Man United,,,,Visita gana por más de 3.5,0.0017
-560699,2026-12-20,Arsenal,Man United,,,,Más de 1.5 goles,0.8031
-560699,2026-12-20,Arsenal,Man United,,,,Más de 2.5 goles,0.5801
-560699,2026-12-20,Arsenal,Man United,,,,Más de 3.5 goles,0.3561
-560699,2026-12-20,Arsenal,Man United,,,,Más de 4.5 goles,0.1872
-560699,2026-12-20,Arsenal,Man United,,,,Más de 5.5 goles,0.0854
-560699,2026-12-20,Arsenal,Man United,,,,Local más de 0.5 goles,0.886
-560699,2026-12-20,Arsenal,Man United,,,,Visita más de 0.5 goles,0.5696
-560699,2026-12-20,Arsenal,Man United,,,,Local más de 1.5 goles,0.6385
-560699,2026-12-20,Arsenal,Man United,,,,Visita más de 1.5 goles,0.2068
-560699,2026-12-20,Arsenal,Man United,,,,Local más de 2.5 goles,0.3697
-560699,2026-12-20,Arsenal,Man United,,,,Visita más de 2.5 goles,0.0538
-560699,2026-12-20,Arsenal,Man United,,,,Local más de 3.5 goles,0.1751
-560699,2026-12-20,Arsenal,Man United,,,,Visita más de 3.5 goles,0.0108
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 0-0,0.049
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 0-1,0.0414
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 0-2,0.0174
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 0-3,0.0049
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 0-4,0.001
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 1-0,0.1065
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 1-1,0.0898
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 1-2,0.0379
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 1-3,0.0106
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 1-4,0.0022
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 2-0,0.1157
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 2-1,0.0975
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 2-2,0.0411
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 2-3,0.0116
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 2-4,0.0024
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 3-0,0.0837
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 3-1,0.0706
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 3-2,0.0298
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 3-3,0.0084
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 3-4,0.0018
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 4-0,0.0455
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 4-1,0.0383
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 4-2,0.0162
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 4-3,0.0045
-560699,2026-12-20,Arsenal,Man United,,,,Marcador 4-4,0.001
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Gana local,0.6778
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Empate,0.1894
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Gana visita,0.1329
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Ambos marcan,0.5047
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Local gana por más de 1.5,0.439
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Visita gana por más de 1.5,0.0402
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Local gana por más de 2.5,0.2344
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Visita gana por más de 2.5,0.0093
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Local gana por más de 3.5,0.1045
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Visita gana por más de 3.5,0.0017
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Más de 1.5 goles,0.8031
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Más de 2.5 goles,0.5801
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Más de 3.5 goles,0.3561
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Más de 4.5 goles,0.1872
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Más de 5.5 goles,0.0854
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Local más de 0.5 goles,0.886
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Visita más de 0.5 goles,0.5696
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Local más de 1.5 goles,0.6385
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Visita más de 1.5 goles,0.2068
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Local más de 2.5 goles,0.3697
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Visita más de 2.5 goles,0.0538
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Local más de 3.5 goles,0.1751
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Visita más de 3.5 goles,0.0108
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 0-0,0.049
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 0-1,0.0414
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 0-2,0.0174
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 0-3,0.0049
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 0-4,0.001
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 1-0,0.1065
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 1-1,0.0898
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 1-2,0.0379
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 1-3,0.0106
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 1-4,0.0022
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 2-0,0.1157
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 2-1,0.0975
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 2-2,0.0411
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 2-3,0.0116
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 2-4,0.0024
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 3-0,0.0837
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 3-1,0.0706
+560699,2026-12-20,Arsenal,Man United,1.0,3.0,2.0,Marcador 3-2,0.0298
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 3-3,0.0084
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 3-4,0.0018
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 4-0,0.0455
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 4-1,0.0383
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 4-2,0.0162
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 4-3,0.0045
+560699,2026-12-20,Arsenal,Man United,0.0,3.0,2.0,Marcador 4-4,0.001
 560699,2026-12-20,Arsenal,Man United,,,,Primer gol: local,0.685
 560699,2026-12-20,Arsenal,Man United,,,,Primer gol: visita,0.2659
 560699,2026-12-20,Arsenal,Man United,,,,Primer gol: ninguno,0.049
@@ -9876,3 +9876,86 @@ id,fecha,local,visita,gano,goles_local,goles_visita,mercado,p
 560703,2026-12-27,Man United,Nottingham,,,,Más de 12.5 corners totales,0.1994
 560703,2026-12-27,Man United,Nottingham,,,,Más de 13.5 corners totales,0.1375
 560703,2026-12-27,Man United,Nottingham,,,,Más de 14.5 corners totales,0.0914
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Gana local,0.1528
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Empate,0.22
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Gana visita,0.6273
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Ambos marcan,0.4584
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Local gana por más de 1.5,0.0447
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Visita gana por más de 1.5,0.3719
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Local gana por más de 2.5,0.0099
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Visita gana por más de 2.5,0.1776
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Local gana por más de 3.5,0.0018
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Visita gana por más de 3.5,0.0698
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 1.5 goles,0.7398
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 2.5 goles,0.4909
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 3.5 goles,0.2722
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 4.5 goles,0.1279
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 5.5 goles,0.0518
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Local más de 0.5 goles,0.5435
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Visita más de 0.5 goles,0.8433
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Local más de 1.5 goles,0.1856
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Visita más de 1.5 goles,0.5528
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Local más de 2.5 goles,0.0452
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Visita más de 2.5 goles,0.2837
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Local más de 3.5 goles,0.0085
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Visita más de 3.5 goles,0.1174
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 0-0,0.0715
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 0-1,0.1326
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 0-2,0.1229
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 0-3,0.0759
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 0-4,0.0352
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 1-0,0.0561
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 1-1,0.104
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 1-2,0.0963
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 1-3,0.0595
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 1-4,0.0276
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 2-0,0.022
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 2-1,0.0408
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 2-2,0.0378
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 2-3,0.0233
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 2-4,0.0108
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 3-0,0.0058
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 3-1,0.0107
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 3-2,0.0099
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 3-3,0.0061
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 3-4,0.0028
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 4-0,0.0011
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 4-1,0.0021
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 4-2,0.0019
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 4-3,0.0012
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Marcador 4-4,0.0006
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Primer gol: local,0.2761
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Primer gol: visita,0.6524
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Primer gol: ninguno,0.0715
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 1+,0.9483
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 1+,0.9931
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 2+,0.8086
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 2+,0.9634
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 3+,0.6078
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 3+,0.8962
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 4+,0.4041
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 4+,0.7884
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 5+,0.2405
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 5+,0.6517
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 6+,0.13
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 6+,0.5057
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 7+,0.0645
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 7+,0.3691
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 8+,0.0298
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 8+,0.2545
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 9+,0.0129
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 9+,0.1665
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 10+,0.0053
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 10+,0.1038
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 11+,0.002
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 11+,0.0619
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners local: 12+,0.0008
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Corners visita: 12+,0.0355
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 7.5 corners totales,0.6544
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 8.5 corners totales,0.5368
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 9.5 corners totales,0.4215
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 10.5 corners totales,0.317
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 11.5 corners totales,0.2287
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 12.5 corners totales,0.1585
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 13.5 corners totales,0.1058
+560704,2026-12-27,Crystal Palace,Arsenal,,,,Más de 14.5 corners totales,0.0682
