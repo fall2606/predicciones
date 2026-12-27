@@ -265,78 +265,78 @@
     "archivo_predicciones": "predicciones_nfl.csv",
     "archivo_resultados": "resultados_nfl.csv",
     "capturas": 21930,
-    "filas_resultados": 19618,
-    "ids_resultado_terminal_en_archivo": 19618,
-    "capturas_con_resultado_terminal": 19618,
-    "sin_resultado_terminal": 2312,
+    "filas_resultados": 19710,
+    "ids_resultado_terminal_en_archivo": 19710,
+    "capturas_con_resultado_terminal": 19710,
+    "sin_resultado_terminal": 2220,
     "prediction_id_vacios": 0,
     "prediction_id_duplicados_en_capturas": 0,
     "ids_resultado_duplicados": 0,
     "estados": {
-      "SIN_RESULTADO": 2312,
-      "WIN": 9752,
-      "LOSS": 9866
+      "SIN_RESULTADO": 2220,
+      "WIN": 9798,
+      "LOSS": 9912
     },
-    "n_evaluable": 19618,
-    "tasa_acierto": 0.49709450504638597,
-    "probabilidad_media": 0.49809661432153485,
-    "brier": 0.17435876877067044,
-    "log_loss": 0.5257547379624189,
-    "brier_referencia_muestra": 0.24999155809907453,
+    "n_evaluable": 19710,
+    "tasa_acierto": 0.4971080669710807,
+    "probabilidad_media": 0.4980968932468754,
+    "brier": 0.17415231426104855,
+    "log_loss": 0.5252519545952362,
+    "brier_referencia_muestra": 0.24999163672335625,
     "calibracion_intervalos": [
       {
         "intervalo": "0%-10%",
-        "n": 1329,
-        "probabilidad_media": 0.06932269383799278,
-        "tasa_acierto": 0.10082768999247554
+        "n": 1330,
+        "probabilidad_media": 0.06934542715096303,
+        "tasa_acierto": 0.10075187969924812
       },
       {
         "intervalo": "10%-20%",
-        "n": 3213,
-        "probabilidad_media": 0.14192886309529001,
-        "tasa_acierto": 0.13694366635543107
+        "n": 3230,
+        "probabilidad_media": 0.14191577996979177,
+        "tasa_acierto": 0.13622291021671826
       },
       {
         "intervalo": "20%-30%",
-        "n": 1577,
-        "probabilidad_media": 0.24886792221432008,
-        "tasa_acierto": 0.26252377932783766
+        "n": 1585,
+        "probabilidad_media": 0.2488046568159592,
+        "tasa_acierto": 0.2618296529968454
       },
       {
         "intervalo": "30%-40%",
-        "n": 1661,
-        "probabilidad_media": 0.35322404723509176,
-        "tasa_acierto": 0.38591210114388924
+        "n": 1672,
+        "probabilidad_media": 0.35317301634263815,
+        "tasa_acierto": 0.38516746411483255
       },
       {
         "intervalo": "40%-50%",
-        "n": 2073,
-        "probabilidad_media": 0.4492562115424016,
-        "tasa_acierto": 0.45296671490593343
+        "n": 2082,
+        "probabilidad_media": 0.44924715534568527,
+        "tasa_acierto": 0.4529298751200769
       },
       {
         "intervalo": "50%-60%",
-        "n": 2082,
-        "probabilidad_media": 0.5501475706143805,
-        "tasa_acierto": 0.5437079731027857
+        "n": 2092,
+        "probabilidad_media": 0.5501599350111721,
+        "tasa_acierto": 0.5439770554493308
       },
       {
         "intervalo": "60%-70%",
-        "n": 1661,
-        "probabilidad_media": 0.6472419049461489,
-        "tasa_acierto": 0.6116797110174593
+        "n": 1671,
+        "probabilidad_media": 0.6472992565642651,
+        "tasa_acierto": 0.6122082585278277
       },
       {
         "intervalo": "70%-80%",
-        "n": 1569,
-        "probabilidad_media": 0.7515710782435523,
-        "tasa_acierto": 0.7361376673040153
+        "n": 1577,
+        "probabilidad_media": 0.7516264825333555,
+        "tasa_acierto": 0.7368421052631579
       },
       {
         "intervalo": "80%-90%",
-        "n": 3141,
-        "probabilidad_media": 0.8572908404096519,
-        "tasa_acierto": 0.8605539637058262
+        "n": 3159,
+        "probabilidad_media": 0.8572966221512642,
+        "tasa_acierto": 0.8613485280151947
       },
       {
         "intervalo": "90%-100%",
@@ -349,6 +349,6 @@
     "filas_reconciliacion": 21930,
     "prediction_ids_sin_fila_reconciliacion": 0,
     "reconciliacion_cobertura_completa": true,
-    "pendientes_activos": 92
+    "pendientes_activos": 0
   }
 ]
