@@ -1,6 +1,13 @@
 event_ticker,series_ticker,title,start_time,motivo
 KXCOACHOUTMLBDATE-27NYY,KXCOACHOUTMLBDATE,Aaron Boone: Out by Date,,mercado_no_partido/futuro_premio_o_prop
 KXMLB-27,KXMLB,2027 Pro Baseball Champion,,mercado_no_partido/futuro_premio_o_prop
+KXMLBBGAME-27JAN030500SRGFUT,KXMLBBGAME,Selangor Red Giants vs. FUT Esports,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-27JAN030600ARTS,KXMLBBGAME,Aurora Gaming vs. Team Spirit,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-27JAN030700REYBTR,KXMLBBGAME,Team Rey vs. Bigetron by Vitality,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-27JAN030800VAFCON,KXMLBBGAME,Vigor Apex vs. Falcon Esports,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-27JAN030900NAVIDRE,KXMLBBGAME,Natus Vincere vs. DreamMax,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-27JAN031000FALMNZ,KXMLBBGAME,Team Falcons PH vs. The MongolZ,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
+KXMLBBGAME-27JAN031100YNDXFAL,KXMLBBGAME,Team Yandex vs. Team Falcons,,no_es_MLB/otra_competicion (serie KXMLBBGAME)
 KXMLBCAREERHITS-JALTUVE27,KXMLBCAREERHITS,Jose Altuve Career Regular Season Hits,,evento_no_identificado/otro
 KXMLBCAREERHRS-AJUDGE99,KXMLBCAREERHRS,Aaron Judge Career Regular Season Home Runs,,evento_no_identificado/otro
 KXMLBCAREERHRS-SOHTANI17,KXMLBCAREERHRS,Shohei Ohtani Career Regular Season Home Runs,,evento_no_identificado/otro
